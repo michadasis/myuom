@@ -1,0 +1,534 @@
+{
+  "updatedAt": "2026-12-20T18:53:38.207Z",
+  "source": "https://www.uom.gr/foithtika",
+  "clubs": [
+    {
+      "name": "AIESEC",
+      "url": "https://www.uom.gr/aiesec",
+      "logo": "https://www.uom.gr/assets/site/public/nodes/10426/10959-Blue-Logo-2.png",
+      "description": {
+        "el": [
+          "Η AIESEC είναι ο μεγαλύτερος νεανικός οργανισμός στον κόσμο που διοικείται και αποτελείται αποκλειστικά από άτομα 18-30 ετών. Αυτή τη στιγμή εντοπίζεται σε περισσότερες από 120 χώρες, ενώ η παρουσία της στο Πανεπιστήμιο Μακεδονίας χρονολογείται από το 1979.",
+          "Στόχος μας είναι η ανάπτυξη της ηγεσίας στους νέους. Αυτό το πετυχαίνουμε μέσα από προγράμματα πρακτικής άσκησης ή εθελοντισμού σε διαπολιτισμικά περιβάλλοντα στο εξωτερικό, προσφέροντας όλη την απαραίτητη υποστήριξη στην εκπόνηση των διαδικασιών, αλλά και στη διαμεσολάβηση με τη χώρα υποδοχής των ενδιαφερομένων. Ο οργανισμός μας διέπεται και λειτουργεί στη βάση έξι αξιών - αριστεία, ακεραιότητα, ηγεσία, διαφορετικότητα, ενεργός συμμετοχή, βιωσιμότητα - και προσπαθούμε κάθε δράση μας να εναρμονίζεται με αυτές."
+        ],
+        "en": [
+          "AIESEC is the largest youth organization in the world run and made up exclusively of 18-30 year olds. It is currently located in more than 120 countries, while its presence at the University of Macedonia dates back to 1979.",
+          "Our goal is to develop leadership in young people. We achieve this through internship or volunteering programs in intercultural environments abroad, offering all the necessary support in the preparation of the procedures, but also in mediation with the host country of the interested parties. Our organization is governed and operates on the basis of six values ​​- excellence, integrity, leadership, diversity, active participation, sustainability - and we strive to align everything we do with them."
+        ]
+      },
+      "emails": [],
+      "links": [
+        "https://aiesec.gr/"
+      ]
+    },
+    {
+      "name": "Finance Club UoM",
+      "url": "https://www.uom.gr/finance-club-uom",
+      "logo": null,
+      "description": {
+        "el": [
+          "Το Finance Club UoM, ιδρύθηκε το 2015, με κύριο σκοπό και όραμα τη γεφύρωση του χάσματος μεταξύ αγοράς εργασίας & ακαδημαϊκής κοινότητας, καθώς & την προώθηση της χρηματοοικονομικής επιστήμης.",
+          "Αριθμούμε πάνω από 130 μέλη, αρκετά από τα οποία έχουν διακριθεί σε παγκόσμιους διαγωνισμούς (CFA Institute Research Challenge, DNB Trade Investment Game, CEO Challenge by P&G, Hult Prize).",
+          "Διοργανώνουμε ημερίδες & workshop",
+          "Πραγματοποιούμε επισκέψεις σε εταιρίες και φορείς του χώρου (ΣΟΛ Α.Ε., BSTDB , Χρηματιστηριακό κέντρο Θεσ/νίκης, EBEΘ)",
+          "Εκπονούμε και στη συνέχεια δημοσιεύουμε χρημ/κές μελέτες σε συνεργασία με εταιρίες όπως η VRS(Valuation & Research Specialists) σε πλατφόρμες όπως Bloomberg, Thomson Reuters &Research Pool."
+        ],
+        "en": [
+          "The Finance Club UoM, was founded in 2015, with the main purpose and vision of bridging the gap between the labor market & academic community, as well as the promotion of financial science.",
+          "We count over 130 members, several of whom have distinguished themselves in global competitions (CFA Institute Research Challenge, DNB Trade Investment Game, CEO Challenge by P&G, Hult Prize).",
+          "We organize meetings & workshops",
+          "We make visits to companies and organizations in the area (SOL S.A., BSTDB, Thessaloniki Stock Exchange, EBETH)",
+          "We prepare and then publish financial studies in collaboration with companies such as VRS (Valuation & Research Specialists) on platforms such as Bloomberg, Thomson Reuters & Research Pool."
+        ]
+      },
+      "emails": [],
+      "links": [
+        "https://www.financeclub.gr/",
+        "https://www.facebook.com/events/122195678645787/",
+        "https://www.euro2day.gr/specials/topics/article/1642556/ta-ellhnika-deals-ston-kairo-ton-capital-controls.html?fbclid=IwAR2IcpfdpjwYv03e4gyJ46kW129rGFTP1-NqyW6HJfzB2rDCQgpuaojOvtE"
+      ]
+    },
+    {
+      "name": "Google Developer Group on Campus",
+      "url": "https://www.uom.gr/google-developer-group-on-campus",
+      "logo": "https://www.uom.gr/assets/site/content/gdscuom.jpg",
+      "description": {
+        "el": [
+          "Το Google Developer Group on Campus UoM συστάθηκε τον Ιούλιο 2023, απαριθμεί 86 μέλη και είναι μια ομάδα που απευθύνεται σε όλα τα μέλη του Πανεπιστημίου Μακεδονίας που ενδιαφέρονται για τις τεχνολογίες της Google.",
+          "Οι Φοιτητές/Φοιτήτριες από όλα τα Προπτυχιακά ή Μεταπτυχιακά Προγράμματα που ενδιαφέρονται να αναπτυχθούν ως Προγραμματιστές ή ακόμα και να αναπτύξουν τα Soft Skills τους, μπορούν να συμμετέχουν ενεργά στο Club.",
+          "Η Ομάδα Google Developer Group on Campus έχει πραγματοποιήσει, μέχρι σήμερα, τις κάτωθι εκδηλώσεις:",
+          "Linux Desktop Harmony: Tailoring Your Tux to Feel Like Home",
+          "Google Communities & Brand name. Ο τέλειος συνδυασμός",
+          "Life at Google & Big Tech Interviews",
+          "Certification Study Group - Professional Machine Learning Engineer (6 εβδομάδες)",
+          "Your First End-to-End Zero Cost Data Pipeline on Google Cloud Platform",
+          "Υπεύθυνος της ομάδας: Αναστάσιος Τσάλμας"
+        ],
+        "en": [
+          "The Google Developer Group on Campus UoM was established in July 2023, it lists 86 members and is a group addressed to all members of the University of Macedonia who are interested in Google technologies.",
+          "Students from all Undergraduate or Postgraduate Programs who are interested in developing as Developers or even developing their Soft Skills, can actively participate in the Club.",
+          "The Google Developer Group on Campus has, to date, held the following events:",
+          "Linux Desktop Harmony: Tailoring Your Tux to Feel Like Home",
+          "Google Communities & Brand name. The perfect combination",
+          "Life at Google & Big Tech Interviews",
+          "Certification Study Group - Professional Machine Learning Engineer (6 weeks)",
+          "Your First End-to-End Zero Cost Data Pipeline on Google Cloud Platform",
+          "Team manager: Anastasios Tsalmas"
+        ]
+      },
+      "emails": [
+        "gdsc@uom.edu.gr"
+      ],
+      "links": [
+        "https://gdg.community.dev/gdg-on-campus-university-of-macedonia-thessaloniki-greece/",
+        "https://www.linkedin.com/company/gdsc-uom",
+        "https://facebook.com/developerstudentclubUoM",
+        "https://www.instagram.com/gdsclubuom"
+      ]
+    },
+    {
+      "name": "Heron UoM Robotics",
+      "url": "https://www.uom.gr/heron-uom-robotics",
+      "logo": "https://www.uom.gr/assets/site/content/heron_.png",
+      "description": {
+        "el": [
+          "Η Φοιτητική Ομάδα «Heron UoM Robotics» συστάθηκε την 1η Ιανουαρίου 2023 και αριθμεί 25 μέλη.",
+          "Σκοπός της Ομάδας είναι η προώθηση της γνώσης και της έρευνας στη Ρομποτική και στον Αυτοματισμό, η ανάπτυξη τεχνικών και υπολογιστικών δεξιοτήτων, η ενίσχυση της καινοτομίας και η υλοποίηση τεχνολογικών έργων. Παράλληλα, η Ομάδα επιδιώκει τη συμμετοχή της σε διαγωνισμούς και την επαγγελματική εξέλιξη των Φοιτητών/τριών μέσω πρακτικής εμπειρίας και συνεργασίας. Για την επίτευξη αυτών των στόχων, διοργανώνει εκπαιδευτικές δράσεις, αναπτύσσει έργα, συνεργάζεται με φορείς και συμμετέχει σε επιστημονικές και τεχνολογικές εκδηλώσεις.",
+          "Δράσεις / Διακρίσεις της Ομάδας",
+          "1. Arduino Day - Εκδήλωση στο Πανεπιστήμιο Μακεδονίας - [Απρίλιος 2024], Εισηγητές και υπεύθυνοι εργαστηριακών ασκήσεων.",
+          "2. Minoan Robotsports Competition (Παγκόσμια Ολυμπιάδα) - Απρίλιος 2024, Διαιτητές ρομποτικών αγωνισμάτων και εθελοντές.",
+          "3. RoboTex (Πανελλήνιος διαγωνισμός) & Yokozuna Robot Yusho (Παγκόσμιος διαγωνισμός) - Ιούλιος 2025, Διαιτητές ρομποτικών αγωνισμάτων και εθελοντές.",
+          "1. Unknown Mission League (Πανελλήνιος διαγωνισμός) - Φεβρουάριος 2024, 2η θέση σε \"Seniors Category\", On-the-fly robot making, competing on an unknown quest under time restrictions.",
+          "2. Minoan Robotsports Competition (Παγκόσμια Ολυμπιάδα) - Απρίλιος 2024, 1η θέση σε \"Business Idea\", Exhibition Contes.",
+          "3. RoboTex Hellas (Πανελλήνιος διαγωνισμός) - Οκτώβριος 2024, 4η θέση σε Got 4th place in “Follow the Line”, car-racing Contest.",
+          "Instagram: heron_robotics"
+        ],
+        "en": [
+          "The Student Group \"Heron UoM Robotics\" was founded on January 1, 2023 and has 25 members.",
+          "The purpose of the Group is the promotion of knowledge and research in Robotics and Automation, the development of technical and computational skills, the enhancement of innovation and the implementation of technological projects. At the same time, the Group pursues its participation in competitions and the professional development of the Students through practical experience and cooperation. To achieve these goals, it organizes educational activities, develops projects, cooperates with agencies and participates in scientific and technological events.",
+          "Team Actions / Discriminations",
+          "1. Arduino Day - Event at the University of Macedonia - [April 2024], Lecturers and laboratory exercise leaders.",
+          "2. Minoan Robotsports Competition (World Olympiad) - April 2024, Robotic competition referees and volunteers.",
+          "3. RoboTex (Panhellenic competition) & Yokozuna Robot Yusho (World competition) - July 2025, Robotic competition referees and volunteers.",
+          "1. Unknown Mission League (Panhellenic competition) - February 2024, 2nd place in \"Seniors Category\", On-the-fly robot making, competing on an unknown quest under time restrictions.",
+          "2. Minoan Robotsports Competition (World Olympiad) - April 2024, 1st place in \"Business Idea\", Exhibition Contes.",
+          "3. RoboTex Hellas (Panhellenic competition) - October 2024, 4th place in Got 4th place in “Follow the Line”, car-racing Contest.",
+          "Instagram: heron_robotics"
+        ]
+      },
+      "emails": [
+        "sourstav@uom.edu.gr",
+        "heron@uom.edu.gr"
+      ],
+      "links": []
+    },
+    {
+      "name": "IEEE Student Branch",
+      "url": "https://www.uom.gr/ieee-student-branch",
+      "logo": null,
+      "description": {
+        "el": [
+          "Το Φοιτητικό Παράρτημα (Student Branch) της IEEE στο Πανεπιστήμιο Μακεδονίας αποτελεί μία σημαντική και ιδιαίτερα δραστήρια κοινότητα, αποτελούμενη από Φοιτητές του Πανεπιστημίου. Η εν λόγω κοινότητα αναλαμβάνει τον ρόλο της προώθησης της τεχνολογικής και ακαδημαϊκής ανάπτυξης, συμβάλλοντας ταυτόχρονα στην αύξηση του ακαδημαϊκού κύρους του Πανεπιστημίου Μακεδονίας στον τομέα της τεχνολογίας και της εκπαίδευσης.",
+          "Το φάσμα των δραστηριοτήτων του IEEE Student Branch είναι πολυποίκιλο και επιδρά θετικά στην κατάρτιση και εξέλιξη των μελών του.",
+          "Υπό την αιγίδα του Branch διοργανώνονται ερευνητικές ομιλίες με προσκεκλημένους ομιλητές, οι οποίοι κατά βάση είναι Διακεκριμένοι Καθηγητές, Ερευνητές και Στελέχη Επιχειρήσεων που δραστηριοποιούνται στον ευρύτερο χώρο της Τεχνολογίας και της Επιστήμης.",
+          "To Branch προάγει τη συγκρότηση και τη λειτουργία ερευνητικών ομάδων, που περιλαμβάνουν μέλη του Branch με κοινά ερευνητικά ενδιαφέροντα και επιδιώξεις. Με αυτόν τον τρόπο, ενθαρρύνεται η ομαδικότητα και η συνεργασία, καθώς και η ανάπτυξη δεξιοτήτων και ικανοτήτων σε συγκεκριμένους τομείς έρευνας. Μέσω του IEEE Student Branch, οι φοιτητές έχουν την ευκαιρία να συμμετέχουν σε Διεθνή Προγράμματα και Διαγωνισμούς. Πέραν των δράσεων τεχνολογικής φύσεως, το Branch διοργανώνει κοινωνικές εκδηλώσεις και δραστηριότητες, προσφέροντας στους φοιτητές τη δυνατότητα να δικτυωθούν, να αναπτύσσουν δεξιότητες συνεργασίας και να έρθουν πιο κοντά στην αγορά εργασίας.",
+          "Στις Δράσεις και Διακρίσεις της ομάδας περιλαμβάνονται, μεταξύ άλλων, η Διοργάνωση Εκδήλωσης Υποδοχής Μελών, η Διοργάνωση Ερευνητικής Ομιλίας με τίτλο \"Inter-Networking Intelligent Materials For Software-Defined Physics\" από τον Επίκουρο Καθηγητή Πανεπιστημίου Ιωαννίνων Χρήστο Λιάσκο, η Συμμετοχή στο διαγωνισμό προγραμματισμού IEEE Xreme 17.0 και η Συμμετοχή στο Συνέδριο Voxxed days με παροχή δωρεάν εισιτηρίων.",
+          "Στοιχεία επικοινωνίας:"
+        ],
+        "en": [
+          "The IEEE Student Branch at the University of Macedonia is an important and highly active community, made up of University Students. This community assumes the role of promoting technological and academic development, while contributing to the increase of the academic prestige of the University of Macedonia in the field of technology and education.",
+          "The range of activities of the IEEE Student Branch is diverse and has a positive effect on the training and development of its members.",
+          "Under the auspices of the Branch, research lectures are organized with invited speakers, who are basically Distinguished Professors, Researchers and Business Executives active in the wider field of Technology and Science.",
+          "The Branch promotes the formation and operation of research groups, which include Branch members with common research interests and pursuits. In this way, teamwork and cooperation are encouraged, as well as the development of skills and competences in specific areas of research. Through the IEEE Student Branch, students have the opportunity to participate in International Programs and Competitions. In addition to technological activities, the Branch organizes social events and activities, offering students the opportunity to network, develop collaboration skills and get closer to the job market.",
+          "The group's Actions and Awards include, among others, the Organization of a Member Reception Event, the Organization of a Research Lecture entitled \"Inter-Networking Intelligent Materials For Software-Defined Physics\" by the Assistant Professor of the University of Ioannina Christos Liasco, the Participation in the IEEE Xreme 17.0 programming competition and the Participation in the Voxxed days Conference with the provision of free tickets.",
+          "Contact details:"
+        ]
+      },
+      "emails": [
+        "papadimitriou@uom.edu.gr"
+      ],
+      "links": [
+        "http://ieeesb.uom.gr/events/previous/",
+        "http://ieeesb.uom.gr/",
+        "https://www.linkedin.com/company/92532336",
+        "https://www.facebook.com/groups/866225514821535"
+      ]
+    },
+    {
+      "name": "TEDx University of Macedonia",
+      "url": "https://www.tedxuniversityofmacedonia.com/el/",
+      "logo": null,
+      "description": {
+        "el": [],
+        "en": []
+      },
+      "emails": [],
+      "links": [
+        "https://www.tedxuniversityofmacedonia.com/el/"
+      ]
+    },
+    {
+      "name": "Teen Diplomatic Minds",
+      "url": "https://www.uom.gr/teen-diplomatic-minds",
+      "logo": "https://www.uom.gr/assets/site/content/Teen_Diplomatic_Minds_LogoSm.jpg",
+      "description": {
+        "el": [
+          "Η ομάδα Teen Diplomatic Minds (υπό την αιγίδα του ThessISMUN), συστάθηκε στις 11/5/2025 από τα τρία (3) μέλη: Θαλής-Παναγιώτης Καλαποθάκος, Σεραφείνα Λοϊζίδου, Ρέα Στεφάνοβιτς.",
+          "Aποτελείται από φοιτητές/τριες του Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών του Πανεπιστημίου Μακεδονίας. Μέσα από τη συγκεκριμένη πρωτοβουλία, η ομάδα επιδιώκει να προσφέρει σε μαθητές/τριες δευτεροβάθμιας εκπαίδευσης τις απαραίτητες δεξιότητες που θα τους επιτρέψουν να κατανοήσουν καλύτερα τη φύση και τη λειτουργία των Διεθνών Οργανισμών και των Ευρωπαϊκών θεσμών. Πιο συγκεκριμένα και εντός του παραπάνω πλαισίου, σκοπός του Teen Diplomatic Minds είναι η διοργάνωση δράσεων που θα προετοιμάσουν μαθητές/τριες για τη συμμετοχή τους σε συνέδρια Model United Nations (MUN) και αγώνες ρητορικής.",
+          "Η ομάδα αναλαμβάνει πλήρως την προετοιμασία των μαθητών/τριών, είτε δια ζώσης είτε εξ’ αποστάσεως, παρέχοντας καθοδήγηση, υποστήριξη και τα απαραίτητα εργαλεία για να εξασφαλιστεί η μέγιστη απόδοση και επιτυχία των συμμετοχών τους. Οι εκπαιδευτικοί των σχολείων, σε συνεργασία με την ομάδα, θα μπορούν να συνεισφέρουν σε οργανωτικά και υποστηρικτικά ζητήματα, συμβάλλοντας έτσι στην ενίσχυση της σχέσης μαθητών και δασκάλων και στην καλλιέργεια πνεύματος αλληλοϋποστήριξης σε κάθε τομέα.",
+          "Οι δράσεις της ομάδας περιλαμβάνουν, επίσης, εργαστήρια και ενημερώσεις για τους Διεθνείς Οργανισμούς (ΟΗΕ, Ε.Ε. κ.ά.), καθώς και την επεξήγηση του ρόλου και της λειτουργίας τους. Οι συγκεκριμένες δράσεις μπορούν να πραγματοποιούνται στο πλαίσιο Ημερίδων ή Διεθνών Ημερών, όπως η Ημέρα της Ευρώπης, και να περιλαμβάνουν διαδραστικές παρουσιάσεις, βιωματικές δράσεις και παιχνίδια.",
+          "Ενδεικτικά, ορισμένες σχετικές εγκεκριμένες ιστοσελίδες Διεθνών Οργανισμών με εκπαιδευτικές δραστηριότητες είναι οι παρακάτω:",
+          "Η ομάδα αποσκοπεί στη δημιουργία ενός θεσμού που θα αποτελέσει σημείο αναφοράς για την ανάπτυξη και εξέλιξη των μαθητών/τριών, παρέχοντάς τους πολύτιμες δεξιότητες που θα τους ωφελήσουν τόσο σε ακαδημαϊκό όσο και σε προσωπικό επίπεδο, προσφέροντάς τους μια μοναδική ευκαιρία να αναδειχθούν και να προετοιμαστούν για τις προκλήσεις του μέλλοντος.",
+          "Δράσεις/Διακρίσεις της ομάδας",
+          "Πραγματοποιήθηκαν διαδικτυακές συναντήσεις με εκπαιδευτικούς της δευτεροβάθμιας, με σκοπό τη γνωστοποίηση και ενημέρωσή τους για τις δράσεις που αναλαμβάνει η ομάδα, καθώς και την εγκαθίδρυση μετέπειτα συνεργασίας για το νέο ακαδημαϊκό έτος (βλ. συνημμένη παρουσίαση ppt).",
+          "Θαλής-Παναγιώτης Καλαποθάκος Κ. 6947505033, Ρέα Στεφάνοβιτς, Κ. 6998397922, Σεραφείνα Λοϊζίδου Κ. 6949745200",
+          "Με τον Μέντορα της Ομάδας:"
+        ],
+        "en": [
+          "The Teen Diplomatic Minds group (under the auspices of ThessISMUN), was founded on 11/5/2025 by the three (3) members: Thalis-Panagiotis Kalapothakos, Serafina Loizidou, Rhea Stefanovits.",
+          "It consists of students of the Department of International and European Studies of the University of Macedonia. Through this initiative, the group seeks to provide secondary school students with the necessary skills that will allow them to better understand the nature and functioning of International Organizations and European institutions. More specifically and within the above framework, the purpose of Teen Diplomatic Minds is to organize activities that will prepare students for their participation in Model United Nations (MUN) conferences and rhetoric competitions.",
+          "The team fully undertakes the preparation of the students, either live or remotely, providing guidance, support and the necessary tools to ensure maximum performance and success of their participation. School teachers, in collaboration with the team, will be able to contribute to organizational and support issues, thus helping to strengthen the relationship between students and teachers and to foster a spirit of mutual support in each area.",
+          "The group's activities also include workshops and briefings on International Organizations (UN, EU, etc.), as well as the explanation of their role and function. The specific actions can take place in the context of Conferences or International Days, such as Europe Day, and include interactive presentations, experiential actions and games.",
+          "For example, some relevant approved websites of International Organizations with educational activities are the following:",
+          "The team aims to create an institution that will be a reference point for the growth and development of students, providing them with valuable skills that will benefit them both academically and personally, offering them a unique opportunity to excel and prepare for the challenges of the future.",
+          "Team Actions/Distinctions",
+          "Online meetings were held with secondary school teachers, in order to inform and inform them about the actions undertaken by the group, as well as to establish further cooperation for the new academic year (see attached ppt presentation).",
+          "Thalis-Panagiotis Kalapothakos K. 6947505033, Rhea Stefanovits, K. 6998397922, Serafina Loizidou K. 6949745200",
+          "With the Team Mentor:"
+        ]
+      },
+      "emails": [
+        "icons@uom.edu.gr",
+        "skatsoulis@uom.edu.gr"
+      ],
+      "links": [
+        "https://learning-corner.learning.europa.eu/learning-materials_en",
+        "https://www.un.org/en/teach",
+        "https://go-goals.org/el/%ce%ba%ce%ac%ce%bd%cf%84%ce%b5-%ce%bb%ce%ae%cf%88%ce%b7-%cf%84%ce%b7%cf%82-%cf%83%ce%b5%ce%bb%ce%af%ce%b4%ce%b1%cf%82/",
+        "https://www.instagram.com/tdminds/"
+      ]
+    },
+    {
+      "name": "UοM Debate Club",
+      "url": "https://www.uom.gr/uom-debate-club",
+      "logo": null,
+      "description": {
+        "el": [
+          "Η Λέσχη «UοM Debate Club» (Λέσχη Ρητορείας Πανεπιστηµίου Μακεδονίας) διοικείται και οργανώνεται από τα ιδρυτικά στελέχη. Οι αποφάσεις για τη διεξαγωγή δράσεων ή τον προγραµµατισµό λαµβάνονται οµαδικά από τα ιδρυτικά στελέχη και τα µέλη που συµµετέχουν ενεργά στις δραστηριότητες και δεν υφίσταται διαχείριση χρηµάτων ή οικονοµικών πόρων. Η συµµετοχή είναι εθελοντική και ανοιχτή σε όλους τους φοιτητές/τριες του Πανεπιστηµίου Μακεδονίας. Όλα τα µέλη τηρούν τους σκοπούς και τις αξίες της Λέσχης Ρητορείας η οποία λειτουργεί υπό την επίβλεψη και µε την υποστήριξη των κ.κ. Καθηγητών Νικολάου Μαραντζιδη, Λεωνίδα Καρακατσάνη, Ιωάννη Κωνσταντινίδη και Ιωάννη Παπαδόπουλου του Πανεπιστηµίου Μακεδονίας.",
+          "Δικαίωµα συµµετοχής στη Λέσχη Ρητορείας έχουν όλοι οι φοιτητές/τριες του Πανεπιστηµίου Μακεδονίας και η συµµετοχή δηλώνεται µέσω φόρµας εγγραφής πριν από κάθε δραστηριότητα. Οι οµάδες για τα debates σχηµατίζονται είτε από τα µέλη είτε µε κλήρωση.",
+          "Σκοποί της Λέσχης Ρητορείας είναι η καλλιέργεια δεξιοτήτων επιχειρηµατολογίας και πειθούς, η ανάπτυξη της κριτικής σκέψης, η συµµετοχή σε debates, workshops, εκπαιδευτικές δράσεις και διαγωνισµούς. Τα debates διεξάγονται µε την καθοδήγηση Καθηγητή ή Συντονιστή της λέσχης µια φορά το µήνα. Κάθε debate περιλαµβάνει καθορισµένο χρόνο οµιλίας για κάθε οµάδα και ακολουθεί διαδικασία ψηφοφορίας για την ανάδειξη νικητή. Στη µέση κάθε µήνα διοργανώνεται εκπαιδευτικό workshop. Τα πρωταθλήµατα διεξάγονται στο τέλος κάθε µήνα ή όπως ορίζεται διαφορετικά από την οµάδα. Όλοι οι συµµετέχοντες λαµβάνουν βεβαίωση συµµετοχής και οι νικητές των debates µπορούν να λαµβάνουν επαίνους ή αναγνώριση εντός της λέσχης.",
+          "Δράσεις της ομάδας είναι η διοργάνωση σεμιναρίων ρητορικής και επιχειρηματολογίας, εσωτερικοί διαγωνισμοί και mock debates, η συμμετοχή σε πανελλήνιους και διεθνείς αγώνες ρητορικής (μελλοντικά), workshops με καλεσμένους ομιλητές- καθηγητές, οι συνεργασίες με άλλες πανεπιστημιακές λέσχες, η συμμετοχή σε εκπαιδευτικά συνέδρια και forum και οι δράσεις προβολής και ενημέρωσης εντός του Πανεπιστημίου.",
+          "Το καταστατικό της λέσχης εγκρίθηκε από τα ιδρυτικά στελέχη του Πανεπιστημίου Μακεδονίας στις 9/12/2025. Αλλαγές στο καταστατικό µπορούν να προταθούν από οποιοδήποτε µέλος και να υιοθετηθούν µε οµόφωνη ή πλειοψηφική συµφωνία των ιδρυτικών στελεχών και των συµµετεχόντων στην τρέχουσα περίοδο λειτουργίας. Η διάλυση της λέσχης αποφασίζεται οµόφωνα από τα µέλη που συµµετέχουν στις δραστηριότητες εκείνης της περιόδου.",
+          "Στοιχεία επικοινωνίας:"
+        ],
+        "en": [
+          "The \"UoM Debate Club\" (Speech Club of the University of Macedonia) is managed and organized by the founding members. Decisions to conduct activities or programming are taken collectively by the founding executives and members who actively participate in the activities and there is no management of money or financial resources. Participation is voluntary and open to all students of the University of Macedonia. All members adhere to the purposes and values ​​of the Oratory Club which operates under the supervision and with the support of Mr. Professors Nikolaos Marantzidis, Leonidas Karakatsanis, Ioannis Konstantinidis and Ioannis Papadopoulos of the University of Macedonia.",
+          "All students of the University of Macedonia have the right to participate in the Rhetoric Club and participation is declared through a registration form before each activity. The groups for the debates are formed either by the members or by lot.",
+          "The purposes of the Rhetoric Club are the cultivation of argumentation and persuasion skills, the development of critical thinking, participation in debates, workshops, educational activities and competitions. The debates are held under the guidance of a Professor or Coordinator of the club once a month. Each debate includes a specified speaking time for each group and follows a voting process to select a winner. An educational workshop is organized in the middle of every month. Leagues are held at the end of each month or as otherwise specified by the team. All participants receive a certificate of participation and debate winners may receive praise or recognition within the club.",
+          "Activities of the group are the organization of rhetoric and argumentation seminars, internal competitions and mock debates, participation in pan-Hellenic and international rhetoric competitions (future), workshops with guest speakers-professors, collaborations with other university clubs, participation in educational conferences and forums and promotion and information actions within the University.",
+          "The club's charter was approved by the founding officers of the University of Macedonia on 9/12/2025. Changes to the constitution may be proposed by any member and adopted by unanimous or majority agreement of the founding officers and participants in the current session. The dissolution of the club is decided unanimously by the members participating in the activities of that period.",
+          "Contact details:"
+        ]
+      },
+      "emails": [
+        "debateclub.uom@gmail.com",
+        "bso24158@uom.edu.gr",
+        "ies24146@uom.edu.gr"
+      ],
+      "links": [
+        "https://www.instagram.com/debateclub.uom/?utm_source=ig_web_button_share_sheet"
+      ]
+    },
+    {
+      "name": "UoM MUN Society",
+      "url": "https://www.uom.gr/uom-mun-society",
+      "logo": "https://www.uom.gr/assets/site/content/adm-57/FINAL_UOM.jpg",
+      "description": {
+        "el": [
+          "Η Ομάδα (UoM) MUN Society, συστάθηκε την 1η Σεπτεμβρίου 2025 και δύναται να αποτελείται από απεριόριστο αριθμό μελών, με την προϋπόθεση τα μέλη να αποτελούν εν ενεργεία Προπτυχιακούς ή Μεταπτυχιακούς Φοιτητές του ΠΑΜΑΚ.",
+          "Το UoM MUN Society έχει ως κύριο στόχο τη συλλογική προετοιμασία προπτυχιακών και μεταπτυχιακών φοιτητών του Πανεπιστημίου Μακεδονίας για την συμμετοχή τους σε συνέδρια Model United Nations.",
+          "Η συμμετοχή σε συνέδρια MUN απαιτεί ρητορικές δυνατότητες στην αγγλική γλώσσα, άνεση με τον δημόσιο λόγο, αναλυτική σκέψη, συνεργατικό πνεύμα και, το κυριότερο, ενδιαφέρον για θέματα διεθνούς και ευρωπαϊκού ενδιαφέροντος, καθώς και για τους ίδιους τους διεθνείς οργανισμούς που προσομοιώνονται. Οι εν λόγω δεξιότητες καλλιεργούνται αποτελεσματικά μόνο μέσω συνεχούς εξάσκησης και παρουσίας. Επομένως, η ομάδα θα διεξάγει τακτικές εβδομαδιαίες συναντήσεις, ή εναλλακτικά \"προπονήσεις”, οι οποίες θα περιλαμβάνουν τις εξής δραστηριότητες:",
+          "- Σύντομα σεμινάρια για την εξοικείωση με τους διαδικαστικούς κανόνες των συνεδρίων MUN και με τα καταστατικά των υπό-προσομοίωση επιτροπών.",
+          "- Πρακτικές ασκήσεις ανάπτυξης ρητορικών δυνατοτήτων, δημόσιου λόγου, διαπραγμάτευσης και συνεργασίας.",
+          "- Προσομοιώσεις συνεδριάσεων επιτροπών (mock-sessions), ανάλογων με αυτές στις οποίες οι φοιτητές θα συμμετέχουν στα συνέδρια.",
+          "Πέραν των εβδομαδιαίων \"προπονήσεων\", οι προετοιμασίες θα γίνονται πιο εντατικές και συγκεκριμένες όταν πλησιάζει ένα συνέδριο στο οποίο συμμετέχει η επίσημη αποστολή φοιτητών του Πανεπιστημίου Μακεδονίας.",
+          "Ενδεικτικά, το ακαδημαϊκό έτος 2024-2025, επίσημες αποστολές του ΠΑΜΑΚ συμμετείχαν στα εξής συνέδρια:",
+          "α. RhodesMRC, Ρόδος, 9-13 Οκτωβρίου 2024 (Αποστολή 19 συμμετεχόντων, εκ των οποίων 2 μέλη προεδρείων και 2 διακριθέντες),",
+          "β. ThracingOnMIC, Κομοτηνή, 4-8 Δεκεμβρίου 2024 (Αποστολή 21 συμμετεχόντων, εκ των οποίων 2 μέλη προεδρείων και 1 διακριθείσα),",
+          "γ. ThessISMUN, Θεσσαλονίκη, 23-27 Απριλίου 2025, (Αποστολή 52 συμμετεχόντων, εκ των οποίων 4 μέλη προεδρείων και 6 διακριθέντες),",
+          "δ. LyonMUN, Λυών, 21-24 Μαϊου 2025, (Αποστολή 8 συμμετεχόντων, εκ των οποίων 1 μέλος προεδρείου και 2 διακριθέντες).",
+          "Η δράση της ομάδας, δεν θα περιορίζεται σε εβδομαδιαίες \"προπονήσεις\" και εντατικές προετοιμασίες αποστολών. Θα υπάρξει προσπάθεια για τη διεξαγωγή δραστηριοτήτων ακαδημαϊκού ενδιαφέροντος όπως:",
+          "α. οργανωμένες επισκέψεις σε χώρους και εκδηλώσεις διεθνών και ευρωπαϊκών θεμάτων,",
+          "β. διοργάνωση εσωστρεφών ή εξωστρεφών δρώμενων με διακεκριμένους καθηγητές ή επαγγελματίες ως καλεσμένους, και,",
+          "γ. εσωτερικές δράσεις για το “δέσιμο” των μελών της ομάδας.",
+          "Οι εβδομαδιαίες \"προπονήσεις\", η προετοιμασία αποστολών για τα συνέδρια εξωτερικού και εσωτερικού και οι ακαδημαϊκές δραστηριότητες του UoM MUN Society θα προωθούνται μέσω του επίσημου λογαριασμού της ομάδας στα κοινωνικά δίκτυα Facebook και Instagram. Τα μέλη του PR & Communication Department της ομάδας θα διαχειρίζονται τα social media, τόσο για την ενημέρωση των μελών, όσο και για την ενίσχυση της εξωστρέφειας της ομάδας.",
+          "Επιπλέον, η ομάδα διαθέτει την παρακάτω επίσημη διεύθυνση ηλεκτρονικού ταχυδρομείου για τη διαχείριση αλληλογραφίας ανάμεσα στους συντονιστές του UoM MUN Society και τα μέλη του η οποία θα χρησιμοποιείται και για την επίσημη επικοινωνία με τα αντίστοιχα Σωματεία MUN άλλων Ελληνικών Πανεπιστημίων και Πανεπιστημίων του Εξωτερικού καθώς και στα συνέδρια στα οποία θα συμμετέχουν αποστολές του Πανεπιστημίου Μακεδονίας.",
+          "Στοιχεία Eπικοινωνίας:",
+          "Με τις Συντονίστριες της Ομάδας",
+          "Με τον Μέντορα της Ομάδας"
+        ],
+        "en": [
+          "The (UoM) MUN Society Group was established on September 1, 2025 and may consist of an unlimited number of members, provided that the members are active Undergraduate or Postgraduate Students of PAMAK.",
+          "The main objective of the UoM MUN Society is the collective preparation of undergraduate and postgraduate students of the University of Macedonia for their participation in Model United Nations conferences.",
+          "Participating in MUN conferences requires rhetorical abilities in the English language, comfort with public speaking, analytical thinking, a collaborative spirit and, most importantly, an interest in issues of international and European interest, as well as in the simulated international organizations themselves. These skills are effectively cultivated only through constant practice and presence. Therefore, the team will hold regular weekly meetings, or alternatively \"training sessions\", which will include the following activities:",
+          "- Short seminars to familiarize yourself with the procedural rules of MUN conferences and with the statutes of the simulated committees.",
+          "- Practical exercises to develop rhetorical abilities, public speaking, negotiation and cooperation.",
+          "- Simulations of committee meetings (mock-sessions), similar to those in which the students will participate in the conferences.",
+          "In addition to the weekly \"training sessions\", the preparations will become more intensive and specific when a conference is approaching in which the official student delegation of the University of Macedonia participates.",
+          "For example, in the academic year 2024-2025, official missions of PAMAK participated in the following conferences:",
+          "A. RhodesMRC, Rhodes, 9-13 October 2024 (Dispatch of 19 participants, of which 2 members of bureaus and 2 distinguished),",
+          "B. ThracingOnMIC, Komotini, 4-8 December 2024 (Dispatch of 21 participants, of which 2 members of the bureaus and 1 distinguished),",
+          "C. ThessISMUN, Thessaloniki, April 23-27, 2025, (Dispatch of 52 participants, of which 4 presidium members and 6 distinguished ones),",
+          "D. LyonMUN, Lyon, 21-24 May 2025, (Dispatch of 8 participants, of which 1 member of the board and 2 distinguished persons).",
+          "The team's action will not be limited to weekly \"training sessions\" and intensive mission preparations. There will be an effort to carry out activities of academic interest such as:",
+          "A. organized visits to places and events of international and European issues,",
+          "B. organizing introverted or extroverted events with distinguished professors or professionals as guests, and,",
+          "C. internal actions to \"bond\" the team members.",
+          "The weekly \"training sessions\", the preparation of missions for the external and internal conferences and the academic activities of the UoM MUN Society will be promoted through the official account of the group on the social networks Facebook and Instagram. The members of the group's PR & Communication Department will manage the social media, both to inform the members and to strengthen the group's extroversion.",
+          "In addition, the group has the following official e-mail address for the management of correspondence between the coordinators of the UoM MUN Society and its members, which will also be used for official communication with the corresponding MUN Societies of other Greek Universities and Universities Abroad, as well as in the conferences in which missions of the University of Macedonia will participate.",
+          "Contact details:",
+          "With the Coordinators of the Group",
+          "With the Team Mentor"
+        ]
+      },
+      "emails": [
+        "icons@uom.edu.gr",
+        "uommunsociety@gmail.com",
+        "maria.pandria@gmail.com",
+        "annapouliou003@gmail.com",
+        "skatsoulis@uom.edu.gr"
+      ],
+      "links": []
+    },
+    {
+      "name": "Κοινότητα Ανοικτού Λογισμικού",
+      "url": "https://opensource.uom.gr/",
+      "logo": null,
+      "description": {
+        "el": [],
+        "en": []
+      },
+      "emails": [],
+      "links": [
+        "https://opensource.uom.gr/"
+      ]
+    },
+    {
+      "name": "Λέσχη Κυβερνο-Ασφάλειας",
+      "url": "https://www.uom.gr/lesxh-kyberno-asfaleias",
+      "logo": "https://www.uom.gr/assets/site/content/csc.jpg",
+      "description": {
+        "el": [
+          "Cyber Security Club at University of Macedonia",
+          "Λέσχη Κυβερνο-Ασφάλειας του Πανεπιστημίου Μακεδονίας (ΛΕΚΑ@ΠΑΜΑΚ)",
+          "Η Λέσχη Κυβερνο-Ασφάλειας του Πανεπιστημίου Μακεδονίας ιδρύθηκε τον Απρίλιο του 2021 από τον καθηγητή κ. Ιωάννη Μαυρίδη και μία ομάδα φοιτητών, με σκοπό να δημιουργηθεί ένα σημείο αναφοράς και συναναστροφής μεταξύ φοιτητών που ενδιαφέρονται για την κυβερνοασφάλεια και το Ethical Hacking.",
+          "Αριθμούμε πάνω από 270 μέλη τα οποία εντάσσονται αποκλειστικά στην πανεπιστημιακή κοινότητα του ΠΑΜΑΚ.",
+          "Διοργανώνουμε ομιλίες, παρουσιάσεις, διαγωνισμούς CtF, εκπαιδευτικές δραστηριότητες, workshops κ.ά.",
+          "Συμμετέχουμε με σημαντική επιτυχία σε εθνικούς και διεθνείς διαγωνισμούς κυβερνοασφάλειας και Ethical Hacking (ΠΑΝΟΠΤΗΣ, Hack the Box for Universities, Πανελλήνιος Διαγωνισμός Πανεπιστημίων UniWA, κ.ά.).",
+          "Διαθέτουμε τον απαραίτητο εξοπλισμό και χώρο με την υποστήριξη του Εργαστηρίου Πολυμέσων, Ασφάλειας και Δικτύωσης (MSN lab).",
+          "Αίθουσα: 333 (3ος όροφος κτιρίου Γ) Εργαστήριο Πολυμέσων, Ασφάλειας & Δικτύωσης (MSN lab)"
+        ],
+        "en": [
+          "Cyber ​​Security Club at University of Macedonia",
+          "Cyber ​​Security Club of the University of Macedonia (ЛЕКА@ПАМАК)",
+          "The Cyber ​​Security Club of the University of Macedonia was founded in April 2021 by Professor Mr. Ioannis Mavridis and a group of students, with the aim of creating a point of reference and interaction between students interested in cyber security and Ethical Hacking.",
+          "We count over 270 members who are exclusively part of the PAMAK university community.",
+          "We organize speeches, presentations, CtF competitions, educational activities, workshops, etc.",
+          "We participate with considerable success in national and international cyber security and Ethical Hacking competitions (PANOPTIS, Hack the Box for Universities, UniWA Panhellenic University Competition, etc.).",
+          "We have the necessary equipment and space with the support of the Multimedia, Security and Networking Laboratory (MSN lab).",
+          "Room: 333 (3rd floor of building C) Multimedia, Security & Networking Lab (MSN lab)"
+        ]
+      },
+      "emails": [
+        "csc@uom.edu.gr"
+      ],
+      "links": [
+        "https://csc.uom.gr/",
+        "https://msnlab.uom.gr",
+        "https://csc.uom.gr/cdi3/login.html"
+      ]
+    },
+    {
+      "name": "Ομάδα Δράσεων Αλληλεγγύης Πανεπιστημίου Μακεδονίας",
+      "url": "https://www.uom.gr/omada-draseon-allhleggyhs-panepisthmioy-makedonias",
+      "logo": "https://www.uom.gr/assets/site/content/omada_draseon_allileggyihs_pamak.jpg",
+      "description": {
+        "el": [
+          "Η Ομάδα Δράσεων Αλληλεγγύης του Πανεπιστημίου Μακεδονίας είναι μια φοιτητική εθελοντική ομάδα που αποβλέπει κυρίως στην προσφορά βοήθειας σε κοινωφελείς οργανισμούς και σε άτομα που την έχουν ανάγκη. Σχηματίστηκε τον Σεπτέμβριο 2021, με υπεύθυνο καθηγητή τον κ. Ιωάννη Νικολαΐδη, και απευθύνεται σε όλους τους νέους-ες που έχουν διάθεση για συνεισφορά. Μέσω της ομάδας δίνεται η δυνατότητα απόκτησης νέων εμπειριών, σε ένα φιλικό και θετικό περιβάλλον, και η απόκτηση γνώσεων και δεξιοτήτων από τις ποικίλες εθελοντικές δράσεις της.",
+          "Μπορείς να γίνεις μέλος της ομάδας μας συμπληρώνοντας την εξής φόρμα:",
+          "Επικοινώνησε μαζί μας εδώ:"
+        ],
+        "en": [
+          "The Solidarity Action Group of the University of Macedonia is a student volunteer group that mainly aims to offer help to charitable organizations and people in need. It was formed in September 2021, with Mr. Ioannis Nicolaidis as the responsible professor, and is addressed to all young people who are willing to contribute. Through the group, it is possible to gain new experiences, in a friendly and positive environment, and to acquire knowledge and skills from its various voluntary actions.",
+          "You can become a member of our team by filling out the following form:",
+          "Contact us here:"
+        ]
+      },
+      "emails": [
+        "solidarityactionsgroup@uom.edu.gr"
+      ],
+      "links": [
+        "https://forms.gle/LXYsf4aFJ1ApCQEC8",
+        "https://www.facebook.com/solidarity.actions.group.uom",
+        "https://www.instagram.com/solidaritygroup.uom/"
+      ]
+    },
+    {
+      "name": "Ομάδα Εθελοντών της Μονάδας Ισότιμης Πρόσβασης",
+      "url": "https://www.uom.gr/isot-amea/ethelontismos",
+      "logo": "https://www.uom.gr/assets/site/content/adm-95/%CE%9B%CE%9F%CE%93%CE%9F%CE%A4%CE%A5%CE%A0%CE%9F_%CE%95%CE%98%CE%95%CE%9B%CE%9F%CE%9D%CE%A4%CE%99%CE%A3%CE%9C%CE%9F%CE%A3new.png",
+      "description": {
+        "el": [
+          "Ήρθε η στιγμή να γίνεις η αλλαγή που θα ήθελες να δεις στο Πανεπιστήμιό σου! Μπες στην ομάδα, πρόσφερε, συνεργάσου και ζήσε την εμπειρία του εθελοντισμού από κοντά.",
+          "Η Μονάδα Ισότιμης Πρόσβασης του Πανεπιστημίου Μακεδονίας σε καλεί να γίνεις μέλος της ομάδας των εθελοντριών και εθελοντών που στηρίζουν συμφοιτήτριες και συμφοιτητές με αναπηρία ή/και ειδικές εκπαιδευτικές ανάγκες.",
+          "Ως εθελόντρια ή εθελοντής μπορείς να:",
+          "συμμετάσχεις σε εκπαίδευση που θα παρέχουμε, ώστε να είσαι έτοιμος/η να υποστηρίξεις τους συμφοιτητές σου,",
+          "βοηθήσεις συμφοιτητές σου να έχουν ισότιμη πρόσβαση στις πανεπιστημιακές δραστηριότητες,",
+          "υποστηρίξεις πρακτικά τη φοίτησή τους (π.χ. σημειώσεις, καθοδήγηση, ομαδική μελέτη),",
+          "πάρεις μέρος σε εκδηλώσεις, σεμινάρια και άλλες δραστηριότητες της Μονάδας,",
+          "συμβάλεις σε μια κουλτούρα συνεργασίας, αλληλεγγύης και αποδοχής.",
+          "Και φυσικά, η προσφορά σου αναγνωρίζεται επίσημα!",
+          "Με τη συμμετοχή σου στο πρόγραμμα, θα λάβεις Πιστοποίηση Εθελοντισμού από τη Μονάδα Ισότιμης Πρόσβασης — ένα σημαντικό αποδεικτικό κοινωνικής προσφοράς που μπορεί να εμπλουτίσει το βιογραφικό σου και να σε συνοδεύει στην ακαδημαϊκή και επαγγελματική σου πορεία.",
+          "Ο εθελοντισμός δεν είναι απλώς μια πράξη — είναι μια εμπειρία που γεμίζει την καθημερινότητά σου με νόημα, χαμόγελα και ανθρώπινες σχέσεις.",
+          "Αν θέλεις να συμμετάσχεις, συμπλήρωσε τη Αίτηση εγγραφής εθελοντή/εθελόντριαςστη Μονάδα Ισότιμης Πρόσβασης ΠαΜακ",
+          "Έλα να χτίσουμε μαζί ένα Πανεπιστήμιο που στηρίζεται στην αλληλεγγύη και την αλληλοκατανόηση!",
+          "Γιατί το “μαζί” είναι πάντα πιο δυνατό."
+        ],
+        "en": [
+          "The time has come to be the change you would like to see in your University! Join the team, offer, collaborate and live the volunteering experience up close.",
+          "The Equal Access Unit of the University of Macedonia invites you to become a member of the group of volunteers who support fellow students with disabilities and/or special educational needs.",
+          "As a volunteer you can:",
+          "Participate in training that we will provide, so that you are ready to support your fellow students,",
+          "Help your fellow students to have equal access to university activities,",
+          "Practically support their studies (e.g. notes, guidance, group study),",
+          "Take part in events, seminars and other activities of the Unit,",
+          "You contribute to a culture of cooperation, solidarity and acceptance.",
+          "And of course, your offer is officially recognized!",
+          "By participating in the program, you will receive a Volunteer Certificate from the Equal Access Unit — an important proof of social contribution that can enrich your resume and accompany you on your academic and professional path.",
+          "Volunteering is not just an act — it's an experience that fills your daily life with meaning, smiles and human connections.",
+          "If you want to participate, fill out the Volunteer Registration Application at the PaMak Equal Access Unit",
+          "Let's build together a University based on solidarity and mutual understanding!",
+          "Because \"together\" is always stronger."
+        ]
+      },
+      "emails": [
+        "mip@uom.edu.gr"
+      ],
+      "links": [
+        "https://docs.google.com/forms/d/e/1FAIpQLSfn0tqHP3F0fGLo2cK1qFUG3O2cqLl_Bo2BR7VDLaT1TTSOGg/viewform?usp=sharing&ouid=101744313769106628688"
+      ]
+    },
+    {
+      "name": "Ρητορικός Όμιλος «Λέγειν»",
+      "url": "https://www.uom.gr/rhtorikos-omilos-legein",
+      "logo": null,
+      "description": {
+        "el": [
+          "Ο ρητορικός όμιλος «Λέγειν» είναι ο όμιλος που αποσκοπεί στην ανάπτυξη κριτικής σκέψης των Φοιτητών μέσω της εύρεσης της επιχειρηματολογίας και του brainstorming, και, βοηθά στην καταπολέμηση του φόβου που δημιουργεί ο δημόσιος λόγος (public speaking).",
+          "Τα οφέλη, στα συμμετέχοντα μέλη του ομίλου, είναι η επαφή και ευαισθητοποίησή τους για τα τρέχοντα διεθνολογικά, κοινωνικά και πολιτικά θέματα, και παράλληλα η πνευματική τους εγρήγορση σε θέματα με φιλοσοφική χροιά.",
+          "Ο όμιλος ξεκίνησε τον Δεκέμβριο του 2022 και αποτελείται από τους κ.κ. Αναστάσιο Αραϊλούδη, Βαρβάρα Λάμαρη, Ιωάννη Οπλασένη, Θάνο Τσομπανόπουλο και Ηλιάνα Τσόχα, οι οποίοι έχουν συντονιστικό ρόλο και από μεταβλητό αριθμό μελών.",
+          "Οι συναντήσεις είναι ανοιχτές σε όλους χωρίς δέσμευση και οι συναντήσεις είναι εβδομαδιαίες διάρκειας δύο ωρών.",
+          "Facebook: www.facebook.com/groups/legein",
+          "Instagram: @legein.uom",
+          "Linktree στο οποίο εμπεριέχονται όλα τα μέσα επικοινωνίας μας και λοιπά: linktr.ee/legein.uom"
+        ],
+        "en": [
+          "The Rhetoric group \"Legen\" is the group that aims to develop students' critical thinking through finding arguments and brainstorming, and helps combat the fear of public speaking.",
+          "The benefits, to the participating members of the group, are their contact and awareness of current international, social and political issues, and at the same time their intellectual alertness in matters of a philosophical nature.",
+          "The group started in December 2022 and consists of Mr. Anastasios Arailoudi, Varvara Lamaris, Ioannis Oplaseni, Thanos Tsombanopoulos and Iliana Tsocha, who have a coordinating role and a variable number of members.",
+          "Meetings are open to all without commitment and meetings are weekly for two hours.",
+          "Facebook: www.facebook.com/groups/legein",
+          "Instagram: @legein.uom",
+          "Linktree which contains all our means of communication and so on: linktr.ee/legein.uom"
+        ]
+      },
+      "emails": [
+        "debateam.uom@gmail.com",
+        "arailtasos@gmail.com"
+      ],
+      "links": [
+        "http://www.facebook.com/groups/legein",
+        "http://linktr.ee/legein.uom"
+      ]
+    },
+    {
+      "name": "Σκακιστική Ομάδα ΠαΜακ",
+      "url": "https://www.uom.gr/skakistikh-omada-pamak",
+      "logo": "https://www.uom.gr/assets/site/content/chess_UoM_logo%20-%20Copy%201.png",
+      "description": {
+        "el": [
+          "Η Σκακιστική Ομάδα του Πανεπιστημίου Μακεδονίας, ιδρύθηκε με σκοπό τη δημιουργία σκακιστικής κοινότητας στο Πανεπιστήμιο, με άτομα που είναι ήδη σκακιστές και θέλουν να ασχοληθούν με το αγαπημένο τους άθλημα, αλλά και με άτομα που δεν είναι αλλά έχουν θέληση να μάθουν περισσότερα. Η ομάδα αυτή έχει ενεργό ρόλο με υλοποίηση διαφόρων δραστηριοτήτων, όπως η συνάντηση των μελών της για φιλικούς αγώνες ή μαθήματα από πιο έμπειρους παίκτες, διεξαγωγή ενδοπανεπιστημιακών τουρνουά (έχουν ήδη πραγματοποιηθεί δύο φορές) και άλλες ομαδικές δράσεις όπως σιμουλτανέ από κορυφαίους Έλληνες σκακιστές. Επίσης, στόχος είναι και η συμμετοχή σε ατομικά ή/και ομαδικά διαπανεπιστημιακά πρωταθλήματα Σκάκι.",
+          "Η Σκακιστική Ομάδα ξεκίνησε τον Σεπτέμβριο 2022 και αριθμεί 137 μέλη. Στα δύο χρόνια λειτουργίας της έχουν διεξαχθεί επιτυχώς δύο Τουρνουά Σκακιού σύντομου χρόνου με μεγάλη ανταπόκριση από την πανεπιστημιακή κοινότητα, ενώ παράλληλα οργανώθηκαν αγώνες σιμουλτανέ με κορυφαίους Έλληνες τιτλούχους σκακιστές (GM και FM).",
+          "Επικοινωνία στα Social Media:"
+        ],
+        "en": [
+          "The Chess Team of the University of Macedonia was founded with the aim of creating a chess community at the University, with people who are already chess players and want to engage in their favorite sport, but also with people who are not but who want to learn more. This group has an active role by implementing various activities, such as the meeting of its members for friendly matches or lessons from more experienced players, holding intra-university tournaments (they have already been held twice) and other group actions such as simultanes by top Greek chess players. Also, the goal is to participate in individual and/or team interuniversity Chess championships.",
+          "Η Σκακιστική Ομάδα ξεκίνησε τον Σεπτέμβριο 2022 και αριθμεί 137 μέλη. In its two years of operation, two short-term Chess Tournaments have been successfully held with a great response from the university community, while simultaneous matches were organized with top Greek title-holder chess players (GM and FM).",
+          "Contact on Social Media:"
+        ]
+      },
+      "emails": [
+        "chess@uom.edu.gr"
+      ],
+      "links": [
+        "https://chess.uom.gr/",
+        "https://discord.gg/XXf6pvePrv",
+        "https://www.facebook.com/groups/455607596757531",
+        "https://www.instagram.com/chess_uom"
+      ]
+    },
+    {
+      "name": "Σύλλογος Φοιτητών",
+      "url": "https://www.uom.gr/syllogos-foithton-20669",
+      "logo": null,
+      "description": {
+        "el": [
+          "Ο Σύλλογος Φοιτητών Πανεπιστημίου Μακεδονίας αποτελεί το θεσμικό όργανο εκπροσώπησης των φοιτητών του Πανεπιστημίου και εργάζεται για τη βελτίωση της καθημερινότητάς τους, την προάσπιση των δικαιωμάτων τους και τη δημιουργία μιας ενεργής πανεπιστημιακής κοινότητας.",
+          "Καθ’ όλη τη διάρκεια του ακαδημαϊκού έτους, ο Σύλλογος διοργανώνει επιστημονικές ημερίδες, φοιτητικά συνέδρια και δράσεις ενημέρωσης και ευαισθητοποίησης. Μέσα από αυτές τις πρωτοβουλίες, οι φοιτητές μπορούν να γνωρίσουν καλύτερα το αντικείμενο των σπουδών τους, να ανταλλάξουν ιδέες, να συμμετάσχουν σε συζητήσεις και να αποκτήσουν εμπειρίες χρήσιμες για την προσωπική και επαγγελματική τους πορεία.",
+          "Μέλη του Συλλόγου είναι όλοι οι εγγεγραμμένοι φοιτητές του Πανεπιστημίου Μακεδονίας. Ο Σύλλογος είναι ανοιχτός στις ιδέες, τις προτάσεις και τη συμμετοχή τους.",
+          "Τηλέφωνα: 697 980 6106 · 698 582 6929",
+          "LinkedIn: Σύλλογος Φοιτητών Πανεπιστημίου Μακεδονίας"
+        ],
+        "en": [
+          "The Student Association of the University of Macedonia is the institutional body representing the students of the University and works to improve their daily life, defend their rights and create an active university community.",
+          "Throughout the academic year, the Association organizes scientific days, student conferences and information and awareness activities. Through these initiatives, students can get to know the subject of their studies better, exchange ideas, participate in discussions and gain experiences useful for their personal and professional career.",
+          "Members of the Association are all registered students of the University of Macedonia. The Association is open to their ideas, suggestions and participation.",
+          "Phones: 697 980 6106; 698 582 6929",
+          "LinkedIn: University of Macedonia Student Association"
+        ]
+      },
+      "emails": [
+        "sf@uom.edu.gr"
+      ],
+      "links": [
+        "https://www.instagram.com/sf_pamak/"
+      ]
+    },
+    {
+      "name": "Σύλλογος Φοιτητών Erasmus",
+      "url": "http://uom.esngreece.gr/",
+      "logo": null,
+      "description": {
+        "el": [],
+        "en": []
+      },
+      "emails": [],
+      "links": [
+        "http://uom.esngreece.gr/"
+      ]
+    },
+    {
+      "name": "Φωτογραφική Λέσχη",
+      "url": "https://sites.google.com/uom.edu.gr/uomphotography/",
+      "logo": null,
+      "description": {
+        "el": [],
+        "en": []
+      },
+      "emails": [],
+      "links": [
+        "https://sites.google.com/uom.edu.gr/uomphotography/"
+      ]
+    }
+  ]
+}

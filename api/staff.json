@@ -1,0 +1,4347 @@
+{
+  "updatedAt": "2026-12-20T17:55:52.355Z",
+  "departments": {
+    "dai": {
+      "source": "https://www.uom.gr/dai/akadhmaiko-prosopiko",
+      "members": [
+        {
+          "slug": "geor",
+          "name": {
+            "el": {
+              "first": "Χρήστος",
+              "last": "Γεωργιάδης"
+            },
+            "en": {
+              "first": "Christos",
+              "last": "Georgiadis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Κοσμήτορας",
+              "en": "Dean of the School"
+            }
+          ],
+          "phone": "2310 891.869",
+          "email": "geor@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1531/3460-geor-2.png"
+        },
+        {
+          "slug": "gkoloniari",
+          "name": {
+            "el": {
+              "first": "Γεωργία",
+              "last": "Κολωνιάρη"
+            },
+            "en": {
+              "first": "Georgia",
+              "last": "Koloniari"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [
+            {
+              "el": "Αναπληρωτής Κοσμήτορας",
+              "en": "Deputy Dean of the School"
+            }
+          ],
+          "phone": "2310 891.887",
+          "email": "gkoloniari@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1547/1184-gkoloniari-2.jpg"
+        },
+        {
+          "slug": "kvergidis",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Βεργίδης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Vergidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.637",
+          "email": "kvergidis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1546/28238-kostas2026-2.jpeg"
+        },
+        {
+          "slug": "dasilas",
+          "name": {
+            "el": {
+              "first": "Απόστολος",
+              "last": "Δασίλας"
+            },
+            "en": {
+              "first": "Apostolos",
+              "last": "Dasilas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.883",
+          "email": "dasilas@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "gevan",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Ευαγγελίδης"
+            },
+            "en": {
+              "first": "Georgios",
+              "last": "Evangelidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.844",
+          "email": "gevan@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1522/1183-gevan-2.jpg"
+        },
+        {
+          "slug": "kaskalis",
+          "name": {
+            "el": {
+              "first": "Θεόδωρος",
+              "last": "Κασκάλης"
+            },
+            "en": {
+              "first": "Theodoros",
+              "last": "Kaskalis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.885",
+          "email": "kaskalis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1529/1194-kaskalis-2.jpg"
+        },
+        {
+          "slug": "kitsios",
+          "name": {
+            "el": {
+              "first": "Φώτιος",
+              "last": "Κίτσιος"
+            },
+            "en": {
+              "first": "Fotios",
+              "last": "Kitsios"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.718",
+          "email": "kitsios@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1543/2972-Kitsios-2.png"
+        },
+        {
+          "slug": "mmadas",
+          "name": {
+            "el": {
+              "first": "Μιχαήλ",
+              "last": "Μαντάς"
+            },
+            "en": {
+              "first": "Michail",
+              "last": "Madas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.773",
+          "email": "mmadas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1549/29013-mmadas-2.jpg"
+        },
+        {
+          "slug": "kmarg",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Μαργαρίτης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Margaritis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.891",
+          "email": "kmarg@uom.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1510/1200-kmarg-2.jpg"
+        },
+        {
+          "slug": "mavridis",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Μαυρίδης"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Mavridis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.868",
+          "email": "mavridis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1527/1847-Mavridis-2.jpg"
+        },
+        {
+          "slug": "nikolai",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Νικολαΐδης"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Nikolaidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.878",
+          "email": "nikolai@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1539/3091-nikolai-2.png"
+        },
+        {
+          "slug": "stelios",
+          "name": {
+            "el": {
+              "first": "Στυλιανός",
+              "last": "Ξυνόγαλος"
+            },
+            "en": {
+              "first": "Stylianos",
+              "last": "Xinogalos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.895",
+          "email": "stelios@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1535/4778-stelios-2.png"
+        },
+        {
+          "slug": "papadimitriou",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Παπαδημητρίου"
+            },
+            "en": {
+              "first": "Panagiotis",
+              "last": "Papadimitriou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.727",
+          "email": "papadimitriou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1550/10399-papadimitriou5-2.jpg"
+        },
+        {
+          "slug": "yrefanid",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Ρεφανίδης"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Refanidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.859",
+          "email": "yrefanid@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1528/21773-IRefanidis-2.jpeg"
+        },
+        {
+          "slug": "samaras",
+          "name": {
+            "el": {
+              "first": "Νικόλαος",
+              "last": "Σαμαράς"
+            },
+            "en": {
+              "first": "Nikolaos",
+              "last": "Samaras"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.866",
+          "email": "samaras@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1530/30468-SamarasVVector2026-2.jpg"
+        },
+        {
+          "slug": "sifalera",
+          "name": {
+            "el": {
+              "first": "Άγγελος",
+              "last": "Σιφαλέρας"
+            },
+            "en": {
+              "first": "Angelo",
+              "last": "Sifaleras"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.884",
+          "email": "sifalera@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1524/12809-sifaleras-2.jpg"
+        },
+        {
+          "slug": "stiakakis",
+          "name": {
+            "el": {
+              "first": "Εμμανουήλ",
+              "last": "Στειακάκης"
+            },
+            "en": {
+              "first": "Emmanοuil",
+              "last": "Stiakakis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.643",
+          "email": "stiakakis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1536/1219-stiakakis-2.jpg"
+        },
+        {
+          "slug": "tambouris",
+          "name": {
+            "el": {
+              "first": "Ευθύμιος",
+              "last": "Ταμπούρης"
+            },
+            "en": {
+              "first": "Efthimios",
+              "last": "Tambouris"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.889",
+          "email": "tambouris@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1538/1220-tambouris-2.jpg"
+        },
+        {
+          "slug": "kfouskas",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Φούσκας"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Fouskas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.845",
+          "email": "kfouskas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1544/1197-kfouskas-2.jpg"
+        },
+        {
+          "slug": "achat",
+          "name": {
+            "el": {
+              "first": "Αλέξανδρος",
+              "last": "Χατζηγεωργίου"
+            },
+            "en": {
+              "first": "Alexandros",
+              "last": "Chatzigeorgiou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.886",
+          "email": "achat@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1525/30160-Chatzigeorgiou_4site-2.jpg"
+        },
+        {
+          "slug": "dcv",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Χρήστου-Βαρσακέλης"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Hristu-Varsakelis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.721",
+          "email": "dcv@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1532/4825-Hristou-Varsakelis_ed-2.jpg"
+        },
+        {
+          "slug": "kpsannis",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Ψάννης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Psannis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.737",
+          "email": "kpsannis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1542/5331-Psannis-2.jpg"
+        },
+        {
+          "slug": "ampatzoglou",
+          "name": {
+            "el": {
+              "first": "Απόστολος",
+              "last": "Αμπατζόγλου"
+            },
+            "en": {
+              "first": "Apostolos",
+              "last": "Ampatzoglou"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.809",
+          "email": "a.ampatzoglou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/6477/4728-abatzoglou-2.jpg"
+        },
+        {
+          "slug": "spetrido",
+          "name": {
+            "el": {
+              "first": "Σοφία",
+              "last": "Πετρίδου"
+            },
+            "en": {
+              "first": "Sofia",
+              "last": "Petridou"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.639",
+          "email": "spetrido@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1540/18908-SPetridou-2.jpg"
+        },
+        {
+          "slug": "sourstav",
+          "name": {
+            "el": {
+              "first": "Σταύρος",
+              "last": "Σουραβλάς"
+            },
+            "en": {
+              "first": "Stavros",
+              "last": "Souravlas"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.872",
+          "email": "sourstav@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1541/16351-SouravlasS-2.jpg"
+        },
+        {
+          "slug": "pfoul",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Φουληράς"
+            },
+            "en": {
+              "first": "Panagiotis",
+              "last": "Fouliras"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.843",
+          "email": "pfoul@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1534/8867-pfoul_2021-2.jpg"
+        },
+        {
+          "slug": "kgiannou",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Γιαννουτάκης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Giannoutakis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.810",
+          "email": "kgiannou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/10789/11801-Giannoutakhs_Kwstas_340x340-2.png"
+        },
+        {
+          "slug": "ziakis",
+          "name": {
+            "el": {
+              "first": "Χρήστος",
+              "last": "Ζιάκης"
+            },
+            "en": {
+              "first": "Χρήστος",
+              "last": "Ζιάκης"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.897",
+          "email": "ziakis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/20320/30341-ziakis-2.png"
+        },
+        {
+          "slug": "kappes",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Καππές"
+            },
+            "en": {
+              "first": "Georgios",
+              "last": "Kappes"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.709",
+          "email": "kappes@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/19844/29368-gkappes-2.jpg"
+        },
+        {
+          "slug": "pankarakostas-20717",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Καρακώστας"
+            },
+            "en": {
+              "first": "Παναγιώτης",
+              "last": "Καρακώστας"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.894",
+          "email": "pankarakostas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/20717/31192-photo_τμημα-2.jpg"
+        },
+        {
+          "slug": "partarakis",
+          "name": {
+            "el": {
+              "first": "Νικόλαος",
+              "last": "Παρταράκης"
+            },
+            "en": {
+              "first": "Nikolaos",
+              "last": "Partarakis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.769",
+          "email": "partarakis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/17568/24984-1517008924150-2.jpg"
+        },
+        {
+          "slug": "eftprot",
+          "name": {
+            "el": {
+              "first": "Ευτύχιος",
+              "last": "Πρωτοπαπαδάκης"
+            },
+            "en": {
+              "first": "Eytychios",
+              "last": "Protopapadakis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.638",
+          "email": "eftprot@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/12388/32033-myself_ba4b692f-d7f0-4d2c-b494-ab7ff26df704-2.png"
+        },
+        {
+          "slug": "iliass",
+          "name": {
+            "el": {
+              "first": "Ηλίας",
+              "last": "Σακελλαρίου"
+            },
+            "en": {
+              "first": "Ilias",
+              "last": "Sakellariou"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.858",
+          "email": "iliass@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1537/1191-iliass-2.jpg"
+        }
+      ]
+    },
+    "eco": {
+      "source": "https://www.uom.gr/eco/akadhmaiko-prosopiko",
+      "members": [
+        {
+          "slug": "tpanag",
+          "name": {
+            "el": {
+              "first": "Θεόδωρος",
+              "last": "Παναγιωτίδης"
+            },
+            "en": {
+              "first": "Theodore",
+              "last": "Panagiotidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Πρόεδρος Τμήματος",
+              "en": "Head of the Department"
+            }
+          ],
+          "phone": "2310 891.736",
+          "email": "tpanag@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1849/1560-ThPanagiotidis_ed-2.jpg"
+        },
+        {
+          "slug": "economid",
+          "name": {
+            "el": {
+              "first": "Αναστάσιος",
+              "last": "Οικονομίδης"
+            },
+            "en": {
+              "first": "Anastasios",
+              "last": "Economides"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Αντιπρόεδρος Τμήματος",
+              "en": "Vice Precident of Department"
+            }
+          ],
+          "phone": "2310 891.799",
+          "email": "economid@uom.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1836/6866-teconomides-2.jpg"
+        },
+        {
+          "slug": "karagian",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Καραγιάννης"
+            },
+            "en": {
+              "first": "Giannis",
+              "last": "Karagiannis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.759",
+          "email": "karagian@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1844/11999-KaragiannisGiannis-2.jpg"
+        },
+        {
+          "slug": "ckyrtsou",
+          "name": {
+            "el": {
+              "first": "Κατερίνα",
+              "last": "Κύρτσου"
+            },
+            "en": {
+              "first": "Katerina",
+              "last": "Kyrtsou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.764",
+          "email": "ckyrtsou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1847/18971-IMG_4412_kyrtsou_teliko-2.jpg"
+        },
+        {
+          "slug": "iam",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Μουρμούρας"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Mourmouras"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.792",
+          "email": "iam@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "pantelidis",
+          "name": {
+            "el": {
+              "first": "Θεολόγος",
+              "last": "Παντελίδης"
+            },
+            "en": {
+              "first": "Theologos",
+              "last": "Pantelidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.726",
+          "email": "pantelidis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1850/22117-Photo_Pantelidis-2.jpg"
+        },
+        {
+          "slug": "esartz",
+          "name": {
+            "el": {
+              "first": "Ευτύχιος",
+              "last": "Σαρτζετάκης"
+            },
+            "en": {
+              "first": "Eftihios",
+              "last": "Sartzetakis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.680",
+          "email": "esartz@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1840/1977-Sartzetakis_edited-2.jpg"
+        },
+        {
+          "slug": "sfountas",
+          "name": {
+            "el": {
+              "first": "Στυλιανός",
+              "last": "Φουντάς"
+            },
+            "en": {
+              "first": "Stylianos",
+              "last": "Fountas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.774",
+          "email": "sfountas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1843/1212-sfountas-2.jpg"
+        },
+        {
+          "slug": "anastasialitina",
+          "name": {
+            "el": {
+              "first": "Αναστασία",
+              "last": "Λίτινα"
+            },
+            "en": {
+              "first": "Αναστασία",
+              "last": "Λίτινα"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.663",
+          "email": "anastasia.litina@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/8623/18125-Litina1-2.jpg"
+        },
+        {
+          "slug": "alipranti",
+          "name": {
+            "el": {
+              "first": "Μαρία",
+              "last": "Αλιπράντη"
+            },
+            "en": {
+              "first": "Maria",
+              "last": "Alipranti"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.755",
+          "email": "alipranti@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "zormpas",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Ζορμπάς"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Zormpas"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.688",
+          "email": "zormpas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/16152/21740-zorb_1-2.png"
+        },
+        {
+          "slug": "aris-kartsaklas",
+          "name": {
+            "el": {
+              "first": "Άρης",
+              "last": "Κάρτσακλας"
+            },
+            "en": {
+              "first": "Aris",
+              "last": "Kartsaklas"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.785",
+          "email": "aris.kartsaklas@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "bampinasg",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Μπαμπίνας"
+            },
+            "en": {
+              "first": "Georgios",
+              "last": "Bampinas"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.677",
+          "email": "bampinasg@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "boikos",
+          "name": {
+            "el": {
+              "first": "Σπυρίδων",
+              "last": "Μπόικος"
+            },
+            "en": {
+              "first": "Spyridon",
+              "last": "Boikos"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.779",
+          "email": "boikos@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/4319/14026-boikosSpiridonSquare-2.jpg"
+        },
+        {
+          "slug": "sakkasst",
+          "name": {
+            "el": {
+              "first": "Στυλιανός",
+              "last": "Σακκάς"
+            },
+            "en": {
+              "first": "Στυλιανός",
+              "last": "Σακκάς"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.710",
+          "email": "sakkasst@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/20308/31101-photosakkas-2.png"
+        },
+        {
+          "slug": "psamartzis",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Σαμαρτζής"
+            },
+            "en": {
+              "first": "Panagiotis",
+              "last": "Samartzis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.387",
+          "email": "psamartzis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/12172/14430-samartzis-2.jpg"
+        },
+        {
+          "slug": "ptzika",
+          "name": {
+            "el": {
+              "first": "Παρασκευή",
+              "last": "Τζίκα"
+            },
+            "en": {
+              "first": "Παρασκευή",
+              "last": "Τζίκα"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.761",
+          "email": "ptzika@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "efilipp",
+          "name": {
+            "el": {
+              "first": "Ελευθέριος",
+              "last": "Φιλιππιάδης"
+            },
+            "en": {
+              "first": "Elefterios",
+              "last": "Filippiadis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.770",
+          "email": "efilipp@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/3667/4448-Filippiadis-2.jpg"
+        },
+        {
+          "slug": "christopoulou",
+          "name": {
+            "el": {
+              "first": "Ρεβέκκα",
+              "last": "Χριστοπούλου"
+            },
+            "en": {
+              "first": "Revekka",
+              "last": "Christopoulou"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.825",
+          "email": "christopoulou@uom.edu.gr",
+          "photo": null
+        }
+      ]
+    },
+    "ba": {
+      "source": "https://www.uom.gr/ba/melh-dep",
+      "members": [
+        {
+          "slug": "jasonp",
+          "name": {
+            "el": {
+              "first": "Ιάσων",
+              "last": "Παπαθανασίου"
+            },
+            "en": {
+              "first": "Iason",
+              "last": "Papathanasiou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Πρόεδρος Τμήματος",
+              "en": "Head of the Department"
+            }
+          ],
+          "phone": "2310 891.571",
+          "email": "jasonp@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1639/3908-PapathanasiouJason_ed-2.jpg"
+        },
+        {
+          "slug": "valetras",
+          "name": {
+            "el": {
+              "first": "Βασίλειος",
+              "last": "Αλετράς"
+            },
+            "en": {
+              "first": "Vasilios",
+              "last": "Aletras"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.505",
+          "email": "valetras@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1636/1227-valetras-2.jpg"
+        },
+        {
+          "slug": "a-andronikidis",
+          "name": {
+            "el": {
+              "first": "Ανδρέας",
+              "last": "Ανδρονικίδης"
+            },
+            "en": {
+              "first": "Andreas",
+              "last": "Andronikidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.584",
+          "email": "a.andronikidis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1634/17489-AndronikidisAS-2.jpg"
+        },
+        {
+          "slug": "chris",
+          "name": {
+            "el": {
+              "first": "Χρήστος",
+              "last": "Βασιλειάδης"
+            },
+            "en": {
+              "first": "A. Christos (Chris)",
+              "last": "Vassiliadis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.581",
+          "email": "chris@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1620/3909-vassiliadisCh_ed-2.jpg"
+        },
+        {
+          "slug": "vouzas",
+          "name": {
+            "el": {
+              "first": "Φώτης",
+              "last": "Βούζας"
+            },
+            "en": {
+              "first": "Fotis",
+              "last": "Vouzas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.583",
+          "email": "vouzas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1633/2020-Vouzas_ed-2.jpg"
+        },
+        {
+          "slug": "acg",
+          "name": {
+            "el": {
+              "first": "Ανδρέας",
+              "last": "Γεωργίου"
+            },
+            "en": {
+              "first": "Andreas",
+              "last": "Georgiou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.569",
+          "email": "acg@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1624/15881-acg-pic-2.jpg"
+        },
+        {
+          "slug": "kgotza",
+          "name": {
+            "el": {
+              "first": "Αικατερίνη",
+              "last": "Γκοτζαμάνη"
+            },
+            "en": {
+              "first": "Aikaterini",
+              "last": "Gotzamani"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.568",
+          "email": "kgotza@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1632/1198-kgotza-2.jpg"
+        },
+        {
+          "slug": "jordan",
+          "name": {
+            "el": {
+              "first": "Ιορδάνης",
+              "last": "Ελευθεριάδης"
+            },
+            "en": {
+              "first": "Iordanis",
+              "last": "Eleftheriadis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.591",
+          "email": "jordan@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1630/1582-eleytheriadis-2.jpg"
+        },
+        {
+          "slug": "akatou",
+          "name": {
+            "el": {
+              "first": "Αναστασία",
+              "last": "Κάτου"
+            },
+            "en": {
+              "first": "Anastasia",
+              "last": "Katou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.587",
+          "email": "akatou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1640/4007-KatouA-2.jpg"
+        },
+        {
+          "slug": "kat",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Ταραμπάνης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Tarabanis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.578",
+          "email": "kat@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1622/6051-Tarabanis_ed-2.jpg"
+        },
+        {
+          "slug": "rtsiotsou",
+          "name": {
+            "el": {
+              "first": "Ροδούλα",
+              "last": "Τσιότσου"
+            },
+            "en": {
+              "first": "Rodoula",
+              "last": "Tsiotsou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.576",
+          "email": "rtsiotsou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1641/2002-TsiotsiouREd-2.jpg"
+        },
+        {
+          "slug": "loukas",
+          "name": {
+            "el": {
+              "first": "Λουκάς",
+              "last": "Τσιρώνης"
+            },
+            "en": {
+              "first": "Loukas",
+              "last": "Tsironis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.597",
+          "email": "loukas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1643/18091-loukas006-s-2.jpg"
+        },
+        {
+          "slug": "agoras",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Αγοραστός"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Agorastos"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.572",
+          "email": "agoras@uom.gr",
+          "photo": null
+        },
+        {
+          "slug": "drogalas",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Δρογαλάς"
+            },
+            "en": {
+              "first": "George",
+              "last": "Drogalas"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.537",
+          "email": "drogalas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1645/1179-drogalas-2.jpg"
+        },
+        {
+          "slug": "kkaparis",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Καπάρης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Kaparis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.573",
+          "email": "k.kaparis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1648/3910-KaparisK-2.jpg"
+        },
+        {
+          "slug": "dimkafe",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Καφετζόπουλος"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Kafetzopoulos"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.567",
+          "email": "dimkafe@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/7951/16182-kaf-2.jpg"
+        },
+        {
+          "slug": "ikonst",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Κωνσταντάρας"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Konstantaras"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.695",
+          "email": "ikonst@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1644/3524-IoannisKonstantaras-2.jpg"
+        },
+        {
+          "slug": "tampakoudis",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Ταμπακούδης"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Tampakoudis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.595",
+          "email": "tampakoudis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1642/13960-tamp-2.png"
+        },
+        {
+          "slug": "hatzithomas",
+          "name": {
+            "el": {
+              "first": "Λεωνίδας",
+              "last": "Χατζηθωμάς"
+            },
+            "en": {
+              "first": "Leonidas",
+              "last": "Hatzithomas"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.684",
+          "email": "hatzithomas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1647/19092-LeonidasHatzithomas-2.png"
+        },
+        {
+          "slug": "v-grougiou",
+          "name": {
+            "el": {
+              "first": "Βασιλική",
+              "last": "Γρούγιου"
+            },
+            "en": {
+              "first": "Vasiliki",
+              "last": "Grougiou"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.557",
+          "email": "v.grougiou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1646/1226-v-grougiou-2.jpg"
+        },
+        {
+          "slug": "ekal",
+          "name": {
+            "el": {
+              "first": "Ευάγγελος",
+              "last": "Καλαμπόκης"
+            },
+            "en": {
+              "first": "Evangelos",
+              "last": "Kalampokis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.588",
+          "email": "ekal@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/11228/13759-ekal1-2.jpg"
+        },
+        {
+          "slug": "roxani",
+          "name": {
+            "el": {
+              "first": "Ρωξάνη",
+              "last": "Καραγιάννη"
+            },
+            "en": {
+              "first": "Roxani",
+              "last": "Karagianni"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.192",
+          "email": "roxani@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1756/28016-roxanikaragianni_resize-2.jpg"
+        },
+        {
+          "slug": "katsorae",
+          "name": {
+            "el": {
+              "first": "Ευθύμιος",
+              "last": "Κατσώρας"
+            },
+            "en": {
+              "first": "Eythimios",
+              "last": "Katsoras"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.612",
+          "email": "katsorae@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "kroula",
+          "name": {
+            "el": {
+              "first": "Σταυρούλα",
+              "last": "Κουρδούμπαλου"
+            },
+            "en": {
+              "first": "Stavroula",
+              "last": "Kourdoumpalou"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.599",
+          "email": "kroula@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1635/13677-kourdoumpalou070722-2.jpg"
+        },
+        {
+          "slug": "kroustalis",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Κρουστάλης"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Kroustalis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": null,
+          "email": "kroustalis@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "sklavou",
+          "name": {
+            "el": {
+              "first": "Νικόλαος",
+              "last": "Σκλαβούνος"
+            },
+            "en": {
+              "first": "Nikolaos",
+              "last": "Sklavounos"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.585",
+          "email": "sklavou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/16613/23245-sklavounos-2.jpeg"
+        },
+        {
+          "slug": "gspanos",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Σπανός"
+            },
+            "en": {
+              "first": "George",
+              "last": "Spanos"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.575",
+          "email": "gspanos@uom.edu.gr",
+          "photo": null
+        }
+      ]
+    },
+    "fin": {
+      "source": "https://www.uom.gr/fin/akadhmaiko-prosopiko",
+      "members": [
+        {
+          "slug": "spapado",
+          "name": {
+            "el": {
+              "first": "Συμεών",
+              "last": "Παπαδόπουλος"
+            },
+            "en": {
+              "first": "Simeon",
+              "last": "Papadopoulos"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [
+            {
+              "el": "Πρόεδρος Τμήματος",
+              "en": "Head of the Department"
+            }
+          ],
+          "phone": "2310 891.665",
+          "email": "spapado@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1692/2061-s-papadopoulos-2.jpg"
+        },
+        {
+          "slug": "zapranis",
+          "name": {
+            "el": {
+              "first": "Αχιλλέας",
+              "last": "Ζαπράνης"
+            },
+            "en": {
+              "first": "Achileas",
+              "last": "Zapranis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.690",
+          "email": "zapranis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1685/6161-a-zapranis-new-340x340-2.jpg"
+        },
+        {
+          "slug": "aladas",
+          "name": {
+            "el": {
+              "first": "Ανέστης",
+              "last": "Λαδάς"
+            },
+            "en": {
+              "first": "Anestis",
+              "last": "Ladas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.874",
+          "email": "aladas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1695/13047-aladas-2.jpg"
+        },
+        {
+          "slug": "negakis",
+          "name": {
+            "el": {
+              "first": "Χρήστος",
+              "last": "Νεγκάκης"
+            },
+            "en": {
+              "first": "Christos",
+              "last": "Negkakis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.632",
+          "email": "negakis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1691/9925-negakis-front-2.jpg"
+        },
+        {
+          "slug": "proto",
+          "name": {
+            "el": {
+              "first": "Νικόλαος",
+              "last": "Πρωτόγερος"
+            },
+            "en": {
+              "first": "Nikolaos",
+              "last": "Protogeros"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.681",
+          "email": "proto@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1690/5464-protogeros_id-2.jpg"
+        },
+        {
+          "slug": "tachinakis",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Ταχυνάκης"
+            },
+            "en": {
+              "first": "Panagiotis",
+              "last": "Tachinakis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.564",
+          "email": "tachinakis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1697/2062-p-tachinakis-2.jpg"
+        },
+        {
+          "slug": "alexandridis",
+          "name": {
+            "el": {
+              "first": "Αντώνης",
+              "last": "Αλεξανδρίδης"
+            },
+            "en": {
+              "first": "Antonis",
+              "last": "Alexandridis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.611",
+          "email": "alexandridis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/8016/7103-alexandridis-2.jpg"
+        },
+        {
+          "slug": "slivanis",
+          "name": {
+            "el": {
+              "first": "Ευστράτιος",
+              "last": "Λιβάνης"
+            },
+            "en": {
+              "first": "Efstratios",
+              "last": "Livanis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.685",
+          "email": "slivanis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1694/2060-livanis-2.jpg"
+        },
+        {
+          "slug": "pmessis",
+          "name": {
+            "el": {
+              "first": "Πέτρος",
+              "last": "Μεσσής"
+            },
+            "en": {
+              "first": "Petros",
+              "last": "Messis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.619",
+          "email": "pmessis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1707/10098-pmessis-2.jpg"
+        },
+        {
+          "slug": "gmich",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Μιχαλόπουλος"
+            },
+            "en": {
+              "first": "Georgios",
+              "last": "Michalopoulos"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.692",
+          "email": "gmich@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1688/1185-gmich-2.jpg"
+        },
+        {
+          "slug": "opavlatos",
+          "name": {
+            "el": {
+              "first": "Οδυσσέας",
+              "last": "Παυλάτος"
+            },
+            "en": {
+              "first": "Odysseas",
+              "last": "Pavlatos"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.659",
+          "email": "opavlatos@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/4981/1961-PavlatosOd-2.jpg"
+        },
+        {
+          "slug": "mavragani",
+          "name": {
+            "el": {
+              "first": "Ελένη",
+              "last": "Μαυραγάνη"
+            },
+            "en": {
+              "first": "Eleni",
+              "last": "Mavragani"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.625",
+          "email": "mavragani@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/6712/10099-7178-mavrag-2-2.jpg"
+        },
+        {
+          "slug": "stmavridis",
+          "name": {
+            "el": {
+              "first": "Στυλιανός",
+              "last": "Μαυρίδης"
+            },
+            "en": {
+              "first": "Stylianos",
+              "last": "Mavridis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.805",
+          "email": "st.mavridis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1705/20760-stmavridis-500x500-2.jpg"
+        },
+        {
+          "slug": "kmoutsianas",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Μουτσιάνας"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Moutsianas"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "+30 2310 891.867",
+          "email": "kmoutsianas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/19123/27956-kmoutsianas-340x340-2.jpg"
+        },
+        {
+          "slug": "vpatsika",
+          "name": {
+            "el": {
+              "first": "Βικτώρια",
+              "last": "Πάτσικα"
+            },
+            "en": {
+              "first": "Victoria",
+              "last": "Patsika"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.168",
+          "email": "vpatsika@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/13102/17893-victoria_patsika-2.jpg"
+        },
+        {
+          "slug": "asamara",
+          "name": {
+            "el": {
+              "first": "Αγγελική",
+              "last": "Σαμαρά"
+            },
+            "en": {
+              "first": "Aggeliki",
+              "last": "Samara"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.523",
+          "email": "asamara@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1696/2493-asamara-2.jpg"
+        },
+        {
+          "slug": "a-sikalidis",
+          "name": {
+            "el": {
+              "first": "Αλέξανδρος",
+              "last": "Σικαλίδης"
+            },
+            "en": {
+              "first": "Alexandros",
+              "last": "Sikalidis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.672",
+          "email": "a.sikalidis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/15765/22575-Alexandros_Sikalidis_Photo-2.jpg"
+        },
+        {
+          "slug": "tziogkidisp",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Τζιογκίδης"
+            },
+            "en": {
+              "first": "Panagiotis",
+              "last": "Tziogkidis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.699",
+          "email": "tziogkidisp@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/8846/8201-tziogkidis-340x340-2.jpg"
+        }
+      ]
+    },
+    "ies": {
+      "source": "https://www.uom.gr/ies/akadhmaiko-prosopiko",
+      "members": [
+        {
+          "slug": "icons",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Κωνσταντινίδης"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Konstantinidis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [
+            {
+              "el": "Πρόεδρος Τμήματος",
+              "en": "Head of the Department"
+            }
+          ],
+          "phone": "2310 891.495",
+          "email": "icons@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1731/14422-IK_Profile-2.jpg"
+        },
+        {
+          "slug": "akiohos",
+          "name": {
+            "el": {
+              "first": "Απόστολος",
+              "last": "Κιόχος"
+            },
+            "en": {
+              "first": "Apostolos",
+              "last": "Kiohos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Αντιπρόεδρος Τμήματος",
+              "en": "Deputy Head of the Department"
+            }
+          ],
+          "phone": "2310 891.556",
+          "email": "akiohos@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1741/5916-kiohos_photo-2.jpg"
+        },
+        {
+          "slug": "danag",
+          "name": {
+            "el": {
+              "first": "Δέσποινα",
+              "last": "Αναγνωστοπούλου"
+            },
+            "en": {
+              "first": "Despoina",
+              "last": "Anagnostopoulou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.442",
+          "email": "danag@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1729/5857-Anagnostopoulou_photo-2.jpg"
+        },
+        {
+          "slug": "dergiades",
+          "name": {
+            "el": {
+              "first": "Θεολόγος",
+              "last": "Δεργιαδές"
+            },
+            "en": {
+              "first": "Theologos",
+              "last": "Dergiades"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.738",
+          "email": "dergiades@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1746/5703-Photo_Dergiades-2.jpg"
+        },
+        {
+          "slug": "nk",
+          "name": {
+            "el": {
+              "first": "Νικόλαος",
+              "last": "Κουτσουπιάς"
+            },
+            "en": {
+              "first": "Nikos",
+              "last": "Koutsoupias"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.747",
+          "email": "nk@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1742/5730-NK-UOM3-2.png"
+        },
+        {
+          "slug": "litsas",
+          "name": {
+            "el": {
+              "first": "Σπυρίδων",
+              "last": "Λίτσας"
+            },
+            "en": {
+              "first": "Spyridon",
+              "last": "Litsas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.496",
+          "email": "litsas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1734/21310-slitsas1-2.jpg"
+        },
+        {
+          "slug": "smakris",
+          "name": {
+            "el": {
+              "first": "Σπυρίδων",
+              "last": "Μακρής"
+            },
+            "en": {
+              "first": "Spyridon",
+              "last": "Makris"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.156",
+          "email": "smakris@uom.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1744/1214-smakris-2.jpg"
+        },
+        {
+          "slug": "bitzenis",
+          "name": {
+            "el": {
+              "first": "Αριστείδης",
+              "last": "Μπιτζένης"
+            },
+            "en": {
+              "first": "Aristidis",
+              "last": "Bitzenis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.498",
+          "email": "bitzenis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1732/25645-bitzenis1-2.jpg"
+        },
+        {
+          "slug": "xnikas",
+          "name": {
+            "el": {
+              "first": "Χρήστος",
+              "last": "Νίκας"
+            },
+            "en": {
+              "first": "Christos",
+              "last": "Nikas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.499",
+          "email": "xnikas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1743/5917-Nikas_photo-2.jpg"
+        },
+        {
+          "slug": "ipapadopoulos",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Παπαδόπουλος"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Papadopoulos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.486",
+          "email": "ipapadopoulos@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1735/24205-ipapadopoulos-2.jpg"
+        },
+        {
+          "slug": "dskiadas",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Σκιαδάς"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Skiadas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.354",
+          "email": "dskiadas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1738/3055-Skiadas-2.jpg"
+        },
+        {
+          "slug": "spyr",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Σπυρόπουλος"
+            },
+            "en": {
+              "first": "George",
+              "last": "Spyropoulos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.480",
+          "email": "spyr@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1725/5858-photo_spiropoulos-2.jpg"
+        },
+        {
+          "slug": "striantari",
+          "name": {
+            "el": {
+              "first": "Σωτηρία",
+              "last": "Τριαντάρη"
+            },
+            "en": {
+              "first": "Sotiria",
+              "last": "Triantari"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.596",
+          "email": "striantari@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/17120/25864-striantari1-2.jpg"
+        },
+        {
+          "slug": "gvoskop",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Βοσκόπουλος"
+            },
+            "en": {
+              "first": "Georgios",
+              "last": "Voskopoulos"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": null,
+          "email": "gvoskop@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1733/5713-photo_Voskopoulos-2.jpg"
+        },
+        {
+          "slug": "fbellou",
+          "name": {
+            "el": {
+              "first": "Φωτεινή",
+              "last": "Μπέλλου"
+            },
+            "en": {
+              "first": "Fotini",
+              "last": "Βellou"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.479",
+          "email": "fbellou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1730/5692-Bellou_photo-2.png"
+        },
+        {
+          "slug": "sofiab",
+          "name": {
+            "el": {
+              "first": "Σοφία",
+              "last": "Μπουτσιούκη"
+            },
+            "en": {
+              "first": "Sofia",
+              "last": "Boutsiouki"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.402",
+          "email": "sofiab@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1745/22812-Boutsiouki_photo-2.png"
+        },
+        {
+          "slug": "rpedi",
+          "name": {
+            "el": {
+              "first": "Ρεβέκκα",
+              "last": "Παιδή"
+            },
+            "en": {
+              "first": "Revecca",
+              "last": "Pedi"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.413",
+          "email": "rpedi@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/5393/5731-revecca_pedi_1-2.jpg"
+        },
+        {
+          "slug": "gskevas",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Σκεύας"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Skevas"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.488",
+          "email": "gskevas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/10139/12134-Skevas_photo-2.jpg"
+        },
+        {
+          "slug": "chainoglou",
+          "name": {
+            "el": {
+              "first": "Καλλιόπη",
+              "last": "Χαϊνογλου"
+            },
+            "en": {
+              "first": "Kalliopi",
+              "last": "Chainoglou"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.614",
+          "email": "chainoglou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1737/1175-chainoglou-2.jpg"
+        },
+        {
+          "slug": "vasnik",
+          "name": {
+            "el": {
+              "first": "Νικόλαος",
+              "last": "Βασιλειάδης"
+            },
+            "en": {
+              "first": "Nikolaos",
+              "last": "Vasileiadis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.494",
+          "email": "vasnik@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1740/1230-vasnik-2.jpg"
+        },
+        {
+          "slug": "kzarras",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Ζάρρας"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Zarras"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.476",
+          "email": "kzarras@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1764/23871-photoCV-Zarras-2.jpg"
+        },
+        {
+          "slug": "kkostagiannis",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Κωσταγιάννης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Kostagiannis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.507",
+          "email": "kkostagiannis@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "kmikelis",
+          "name": {
+            "el": {
+              "first": "Κυριάκος",
+              "last": "Μικέλης"
+            },
+            "en": {
+              "first": "Kyriakos",
+              "last": "Mikelis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.492",
+          "email": "kmikelis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1739/1201-kmikelis-2.jpg"
+        },
+        {
+          "slug": "ablouchoutzi-8717",
+          "name": {
+            "el": {
+              "first": "Αναστασία",
+              "last": "Μπλουχουτζή"
+            },
+            "en": {
+              "first": "Αναστασία",
+              "last": "Μπλουχουτζή"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.347",
+          "email": "ablouchoutzi@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/8717/16222-Anastasia_Blouchoutzi-2.jpg"
+        },
+        {
+          "slug": "bozinis",
+          "name": {
+            "el": {
+              "first": "Αθανάσιος",
+              "last": "Μποζίνης"
+            },
+            "en": {
+              "first": "Athanasios",
+              "last": "Bozinis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.658",
+          "email": "bozinis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1736/2233-Bozinis_ed-2.jpg"
+        },
+        {
+          "slug": "esalachas",
+          "name": {
+            "el": {
+              "first": "Ευάγγελος",
+              "last": "Σαλάχας"
+            },
+            "en": {
+              "first": "EVANGELOS",
+              "last": "Salachas"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.613",
+          "email": "esalachas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/18892/29479-foto_salachas-2.png"
+        }
+      ]
+    },
+    "bso": {
+      "source": "https://www.uom.gr/bso/akadhmaiko-prosopiko",
+      "members": [
+        {
+          "slug": "fsiokis",
+          "name": {
+            "el": {
+              "first": "Φώτιος",
+              "last": "Σιώκης"
+            },
+            "en": {
+              "first": "Fotios",
+              "last": "Siokis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Πρόεδρος Τμήματος",
+              "en": "Head of the Department"
+            }
+          ],
+          "phone": "2310 891.459",
+          "email": "fsiokis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1883/30728-fsiokis-2.png"
+        },
+        {
+          "slug": "kt",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Τσιτσελίκης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Tsitselikis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Αναπληρωτής Πρόεδρος Τμήματος",
+              "en": "Deputy Head of Department"
+            }
+          ],
+          "phone": "2310 891.540",
+          "email": "kt@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1877/28760-Foto_pasou2-2.jpg"
+        },
+        {
+          "slug": "vvlasidis",
+          "name": {
+            "el": {
+              "first": "Βλάσιος",
+              "last": "Βλασίδης"
+            },
+            "en": {
+              "first": "Vlasios",
+              "last": "Vlasidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.318",
+          "email": "vvlasidis@uom.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1895/4900-VVlasidis-2.jpg"
+        },
+        {
+          "slug": "egavra",
+          "name": {
+            "el": {
+              "first": "Ελένη",
+              "last": "Γαβρά"
+            },
+            "en": {
+              "first": "Eleni",
+              "last": "Gavra"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.458",
+          "email": "egavra@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "sd",
+          "name": {
+            "el": {
+              "first": "Σοφία",
+              "last": "Δεληπάλλα"
+            },
+            "en": {
+              "first": "Sofia",
+              "last": "Delipalla"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.468",
+          "email": "sd@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1874/18324-sofia-delipalla-17423-big-R-2-4site-2.jpg"
+        },
+        {
+          "slug": "nzaikos",
+          "name": {
+            "el": {
+              "first": "Νικόλαος",
+              "last": "Ζάικος"
+            },
+            "en": {
+              "first": "Nikolaos",
+              "last": "Zaikos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.713",
+          "email": "nzaikos@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1897/31762-Ζάικος_ΦΩΤΟ_Πανεπιστήμιο_Μακεδονίας_2-2.png"
+        },
+        {
+          "slug": "ai",
+          "name": {
+            "el": {
+              "first": "Αλεξάνδρα",
+              "last": "Ιωαννίδου"
+            },
+            "en": {
+              "first": "Alexandra",
+              "last": "Ioannidou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.733",
+          "email": "ai@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/6143/5641-aleka_s-2.jpg"
+        },
+        {
+          "slug": "makara",
+          "name": {
+            "el": {
+              "first": "Εμμανουήλ",
+              "last": "Καραγιάννης"
+            },
+            "en": {
+              "first": "Manos",
+              "last": "Karagiannis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.425",
+          "email": "makara@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "ckarpet",
+          "name": {
+            "el": {
+              "first": "Χρήστος",
+              "last": "Καρπέτης"
+            },
+            "en": {
+              "first": "Christos",
+              "last": "Karpetis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.482",
+          "email": "ckarpet@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1889/4881-Karpetis-2.jpg"
+        },
+        {
+          "slug": "kkentrotis",
+          "name": {
+            "el": {
+              "first": "Κυριάκος",
+              "last": "Κεντρωτής"
+            },
+            "en": {
+              "first": "Kyriakos",
+              "last": "Kentrotis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.797",
+          "email": "kkentrotis@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "akoulak",
+          "name": {
+            "el": {
+              "first": "Αθανάσιος",
+              "last": "Κουλακιώτης"
+            },
+            "en": {
+              "first": "Athanasios",
+              "last": "Koulakiotis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.457",
+          "email": "akoulak@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "imanos",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Μάνος"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Manos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.626",
+          "email": "imanos@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1898/5835-s340manos-2.jpg"
+        },
+        {
+          "slug": "marangos",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Μαραγκός"
+            },
+            "en": {
+              "first": "John",
+              "last": "Marangos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.712",
+          "email": "marangos@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1906/4888-Marangos_2-2.jpg"
+        },
+        {
+          "slug": "nikosm",
+          "name": {
+            "el": {
+              "first": "Νίκος",
+              "last": "Μαραντζίδης"
+            },
+            "en": {
+              "first": "Nikos",
+              "last": "Marantzidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.467",
+          "email": "nikosm@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1867/4866-Marantzidis_2-2.jpg"
+        },
+        {
+          "slug": "smavroge",
+          "name": {
+            "el": {
+              "first": "Σταυρούλα",
+              "last": "Μαυρογένη"
+            },
+            "en": {
+              "first": "Stavroula",
+              "last": "Mavrogeni"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.450",
+          "email": "smavroge@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1902/31590-Μαυρογένη_Σταυρούλα1-2.jpg"
+        },
+        {
+          "slug": "pmichailidis",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Μιχαηλίδης"
+            },
+            "en": {
+              "first": "Panagiotis",
+              "last": "Michailidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.436",
+          "email": "pmichailidis@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "apanopoulos",
+          "name": {
+            "el": {
+              "first": "Αναστάσιος",
+              "last": "Πανόπουλος"
+            },
+            "en": {
+              "first": "Anastasios",
+              "last": "Panopoulos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.157",
+          "email": "apanopoulos@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "hp",
+          "name": {
+            "el": {
+              "first": "Χάρρυ",
+              "last": "Παπαπανάγος"
+            },
+            "en": {
+              "first": "Harry",
+              "last": "Papapanagos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.471",
+          "email": "hp@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1870/4831-Papapanagos-ed-2.jpg"
+        },
+        {
+          "slug": "ksarri",
+          "name": {
+            "el": {
+              "first": "Αικατερίνη",
+              "last": "Σαρρή"
+            },
+            "en": {
+              "first": "Aikaterini",
+              "last": "Sarri"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.349",
+          "email": "ksarri@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1893/3049-Sarri2-2.jpg"
+        },
+        {
+          "slug": "sciprian",
+          "name": {
+            "el": {
+              "first": "Τσιπριάν-Λουκρέτσιους",
+              "last": "Σούτσιου"
+            },
+            "en": {
+              "first": "Tsiprian-Loukretsious",
+              "last": "Soutsiou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.475",
+          "email": "sciprian@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1905/5019-Soutsiou-2.jpg"
+        },
+        {
+          "slug": "ds",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Σταματόπουλος"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Stamatopoulos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.472",
+          "email": "ds@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "ft",
+          "name": {
+            "el": {
+              "first": "Φωτεινή",
+              "last": "Τσιμπιρίδου"
+            },
+            "en": {
+              "first": "Fotini",
+              "last": "Tsibiridou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.426",
+          "email": "ft@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1871/2218-Tsimpiridou_ed-2.jpg"
+        },
+        {
+          "slug": "gxristidis",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Χρηστίδης"
+            },
+            "en": {
+              "first": "Yorgos",
+              "last": "Christidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.460",
+          "email": "gxristidis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1900/16467-R71or78Asfcq-2.jpg"
+        },
+        {
+          "slug": "dakrivoulis",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Ακριβούλης"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Akrivoulis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.775",
+          "email": "dakrivoulis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1894/12625-12556-AKRIVOULIS2-2-2.jpg"
+        },
+        {
+          "slug": "iarmak",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Αρμακόλας"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Armakolas"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.559",
+          "email": "iarmak@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "icarras",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Καρράς"
+            },
+            "en": {
+              "first": "John Constantine",
+              "last": "Carras"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.795",
+          "email": "icarras@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/12229/18394-1114554iKOxb6XF-2.jpg"
+        },
+        {
+          "slug": "elasideri",
+          "name": {
+            "el": {
+              "first": "Ελένη",
+              "last": "Σιδέρη"
+            },
+            "en": {
+              "first": "Eleni",
+              "last": "Sideri"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.439",
+          "email": "elasideri@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/6786/12557-sideri22222-2.jpg"
+        },
+        {
+          "slug": "a-voulvouli",
+          "name": {
+            "el": {
+              "first": "Αιμιλία",
+              "last": "Βουλβούλη"
+            },
+            "en": {
+              "first": "Aimilia",
+              "last": "Voulvouli"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.592",
+          "email": "a.voulvouli@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/19480/28759-image0-2.jpg"
+        },
+        {
+          "slug": "vnzalidis",
+          "name": {
+            "el": {
+              "first": "Βασίλειος",
+              "last": "Ζαλίδης"
+            },
+            "en": {
+              "first": "Vasileios",
+              "last": "Zalidis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.470",
+          "email": "vnzalidis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/12373/18528-oie_bBBXmfOAGCN6-2.jpg"
+        },
+        {
+          "slug": "lkarak",
+          "name": {
+            "el": {
+              "first": "Λεωνίδας",
+              "last": "Καρακατσάνης"
+            },
+            "en": {
+              "first": "Leonidas",
+              "last": "Karakatsanis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.888",
+          "email": "lkarak@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/10607/16033-1793445VDU8UQQ2-2.jpg"
+        },
+        {
+          "slug": "dkarkanis",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Καρκάνης"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Karkanis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.340",
+          "email": "dkarkanis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/12128/31764-ΚΑΡΚΑΝΗΣ_photo_UoM-2.jpg"
+        },
+        {
+          "slug": "kourgiotis",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Κουργιώτης"
+            },
+            "en": {
+              "first": "Panagiotis",
+              "last": "Kourgiotis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.167",
+          "email": "kourgiotis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1922/30437-panos-2.jpg"
+        },
+        {
+          "slug": "akalliarekou",
+          "name": {
+            "el": {
+              "first": "Αικατερίνη",
+              "last": "Καλλιαρέκου"
+            },
+            "en": {
+              "first": "",
+              "last": ""
+            }
+          },
+          "rank": {
+            "el": "Λέκτορες",
+            "en": "Lecturers"
+          },
+          "roles": [],
+          "phone": "2310 891.623",
+          "email": "akalliarekou@uom.edu.gr",
+          "photo": null
+        }
+      ]
+    },
+    "msa": {
+      "source": "https://www.uom.gr/msa/akadhmaiko-prosopiko",
+      "members": [
+        {
+          "slug": "khass",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Χασιώτης"
+            },
+            "en": {
+              "first": "Kostis",
+              "last": "Hassiotis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Πρόεδρος Τμήματος",
+              "en": "Head of the Department"
+            }
+          ],
+          "phone": "2310 891.392",
+          "email": "khass@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1483/1737-khass-2.jpg"
+        },
+        {
+          "slug": "atzakas",
+          "name": {
+            "el": {
+              "first": "Ευθύμιος",
+              "last": "Ατζακάς"
+            },
+            "en": {
+              "first": "Euthimios",
+              "last": "Atzakas"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.328",
+          "email": "atzakas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1493/2513-AtzakasThEd-2.jpg"
+        },
+        {
+          "slug": "achalin",
+          "name": {
+            "el": {
+              "first": "Γερμανός",
+              "last": "Αχαλινοτόπουλος"
+            },
+            "en": {
+              "first": "Germanos",
+              "last": "Achalinotopoulos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.324",
+          "email": "achalin@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1499/5261-AchalinPhoto-2.jpg"
+        },
+        {
+          "slug": "vouvaris",
+          "name": {
+            "el": {
+              "first": "Πέτρος",
+              "last": "Βούβαρης"
+            },
+            "en": {
+              "first": "Petros",
+              "last": "Vouvaris"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.729",
+          "email": "vouvaris@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1497/30897-vouvaris-2.jpg"
+        },
+        {
+          "slug": "gvranos",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Βράνος"
+            },
+            "en": {
+              "first": "Georgios",
+              "last": "Vranos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.490",
+          "email": "gvranos@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1502/27436-Vranos-2.jpg"
+        },
+        {
+          "slug": "acathariou",
+          "name": {
+            "el": {
+              "first": "Αγγελική",
+              "last": "Καθαρίου"
+            },
+            "en": {
+              "first": "Angelica",
+              "last": "Cathariou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.330",
+          "email": "acathariou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1504/2482-Angelica_Cathariou_photo_1-2.jpg"
+        },
+        {
+          "slug": "gkyriakakis",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Κυριακάκης"
+            },
+            "en": {
+              "first": "Georgios",
+              "last": "Kyriakakis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.346",
+          "email": "gkyriakakis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1491/2219-kyriakakis_1-2.jpg"
+        },
+        {
+          "slug": "mmumulides",
+          "name": {
+            "el": {
+              "first": "Μιλτιάδης",
+              "last": "Μουμουλίδης"
+            },
+            "en": {
+              "first": "Miltiadis",
+              "last": "Moumoulidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.940",
+          "email": "mmumulides@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1494/9903-Mumulides-2.jpg"
+        },
+        {
+          "slug": "papandre",
+          "name": {
+            "el": {
+              "first": "Έλενα",
+              "last": "Παπανδρέου"
+            },
+            "en": {
+              "first": "Elena",
+              "last": "Papandreou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.401",
+          "email": "papandre@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1495/1602-papandreouE-2.jpg"
+        },
+        {
+          "slug": "dpatras",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Πάτρας"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Patras"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.395",
+          "email": "dpatras@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1486/5972-PatrasPhoto-2.jpg"
+        },
+        {
+          "slug": "sinopoul",
+          "name": {
+            "el": {
+              "first": "Σωκράτης",
+              "last": "Σινόπουλος"
+            },
+            "en": {
+              "first": "Sokratis",
+              "last": "Sinopoulos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.397",
+          "email": "sinopoul@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1500/4767-sinop-2.jpg"
+        },
+        {
+          "slug": "lstamou",
+          "name": {
+            "el": {
+              "first": "Λελούδα",
+              "last": "Στάμου"
+            },
+            "en": {
+              "first": "Lelouda",
+              "last": "Stamou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.391",
+          "email": "lstamou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1484/3526-stamoufoto-2.png"
+        },
+        {
+          "slug": "dchand",
+          "name": {
+            "el": {
+              "first": "Δημήτριος",
+              "last": "Χανδράκης"
+            },
+            "en": {
+              "first": "Dimitrios",
+              "last": "Chandrakis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.394",
+          "email": "dchand@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1488/1681-dchand-2.jpg"
+        },
+        {
+          "slug": "gzarias",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Ζαρίας"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Zarias"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.397",
+          "email": "gzarias@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1582/3124-zarias-2.jpg"
+        },
+        {
+          "slug": "mariamelig",
+          "name": {
+            "el": {
+              "first": "Μαρία-Έμμα",
+              "last": "Μελιγκοπούλου"
+            },
+            "en": {
+              "first": "Μαρία-Έμμα",
+              "last": "Μελιγκοπούλου"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.410",
+          "email": "mariamelig@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1579/24483-Meligopoulou-2.png"
+        },
+        {
+          "slug": "gpatronas",
+          "name": {
+            "el": {
+              "first": "Γεώργιος",
+              "last": "Πατρώνας"
+            },
+            "en": {
+              "first": "Georgios",
+              "last": "Patronas"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.399",
+          "email": "gpatronas@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1574/5030-patronasphoto-2.jpg"
+        },
+        {
+          "slug": "ipetrin",
+          "name": {
+            "el": {
+              "first": "Ιγκόρ",
+              "last": "Πέτριν"
+            },
+            "en": {
+              "first": "Igor",
+              "last": "Petrin"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.532",
+          "email": "ipetrin@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1492/5885-PetrinPhoto-2.jpg"
+        },
+        {
+          "slug": "kraptis",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Ράπτης"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Raptis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.941",
+          "email": "kraptis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1496/5883-RaptisPhoto1-2.jpg"
+        },
+        {
+          "slug": "arentzep",
+          "name": {
+            "el": {
+              "first": "'Αννα-Μαρία",
+              "last": "Ρεντζεπέρη"
+            },
+            "en": {
+              "first": "Anna-Maria",
+              "last": "Rentzeperi"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.522",
+          "email": "arentzep@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1490/1174-arentzep-2.jpg"
+        },
+        {
+          "slug": "isgouras",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Ζγούρας"
+            },
+            "en": {
+              "first": "Ioannis",
+              "last": "Sgouras"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.187",
+          "email": "isgouras@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1505/7182-sgouras-2.jpg"
+        },
+        {
+          "slug": "vzigeridis",
+          "name": {
+            "el": {
+              "first": "Βασίλειος",
+              "last": "Ζιγκερίδης"
+            },
+            "en": {
+              "first": "Vasilios",
+              "last": "Zigeridis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": null,
+          "email": "vzigeridis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/4793/6511-Zigeridis-2.jpg"
+        },
+        {
+          "slug": "lazaridis-14536",
+          "name": {
+            "el": {
+              "first": "Γιώργος Εμμανουήλ",
+              "last": "Λαζαρίδης"
+            },
+            "en": {
+              "first": "Γιώργος Εμμανουήλ",
+              "last": "Λαζαρίδης"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.396",
+          "email": "lazaridis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/14536/18607-Lazaridis-2.jpg"
+        },
+        {
+          "slug": "danaepm",
+          "name": {
+            "el": {
+              "first": "Μάτσκε Δανάη",
+              "last": "Παπαματθαίου"
+            },
+            "en": {
+              "first": "Matschke Danae",
+              "last": "Papamattheou"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": null,
+          "email": "danae.pm@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/7204/6341-Danae-2.jpg"
+        },
+        {
+          "slug": "tsotiriadis",
+          "name": {
+            "el": {
+              "first": "Θεόφιλος",
+              "last": "Σωτηριάδης"
+            },
+            "en": {
+              "first": "Theofilos",
+              "last": "Sotiriadis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.329",
+          "email": "tsotiriadis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/16424/22240-SOTIRIADIS-2.jpg"
+        },
+        {
+          "slug": "iontsek-19858",
+          "name": {
+            "el": {
+              "first": "Ιωάννης",
+              "last": "Τσεκούρας"
+            },
+            "en": {
+              "first": "Ιωάννης",
+              "last": "Τσεκούρας"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.174",
+          "email": "iontsek@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/19858/29294-Tsekouras-2.jpeg"
+        },
+        {
+          "slug": "eltsikou",
+          "name": {
+            "el": {
+              "first": "Ελευθέριος",
+              "last": "Τσικουρίδης"
+            },
+            "en": {
+              "first": "Eleftherios",
+              "last": "Tsikouridis"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.850",
+          "email": "eltsikou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1503/5518-tsikPhotocrop-2.jpg"
+        }
+      ]
+    },
+    "esp": {
+      "source": "https://www.uom.gr/esp/akadhmaiko-prosopiko",
+      "members": [
+        {
+          "slug": "elkous",
+          "name": {
+            "el": {
+              "first": "Ελένη",
+              "last": "Κουστριάβα"
+            },
+            "en": {
+              "first": "Eleni",
+              "last": "Koustriava"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [
+            {
+              "el": "Πρόεδρος Τμήματος",
+              "en": "Head of the Department"
+            }
+          ],
+          "phone": "2310 891.333",
+          "email": "elkous@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "vkm",
+          "name": {
+            "el": {
+              "first": "Καραβάκου Βασιλική",
+              "last": "†"
+            },
+            "en": {
+              "first": "Karavakou Vasiliki",
+              "last": "†"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.360",
+          "email": "vkm@uom.edu.gr",
+          "photo": null
+        },
+        {
+          "slug": "kz",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Ζαφειρόπουλος"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Zafiropoulos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.487",
+          "email": "kz@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1748/1205-kz-2.jpg"
+        },
+        {
+          "slug": "lefka",
+          "name": {
+            "el": {
+              "first": "Λευκοθέα",
+              "last": "Καρτασίδου"
+            },
+            "en": {
+              "first": "Lefkothea",
+              "last": "Kartasidou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.350",
+          "email": "lefka@uom.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1787/2096-KartasidouL-2.jpg"
+        },
+        {
+          "slug": "okalidou",
+          "name": {
+            "el": {
+              "first": "Αρετή",
+              "last": "Οκαλίδου"
+            },
+            "en": {
+              "first": "Areti",
+              "last": "Okalidou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.358",
+          "email": "okalidou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1785/9481-Okalidou1-2.jpg"
+        },
+        {
+          "slug": "ipapav",
+          "name": {
+            "el": {
+              "first": "Ιωάννα",
+              "last": "Παπαβασιλείου"
+            },
+            "en": {
+              "first": "Ioanna",
+              "last": "Papavassiliou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.524",
+          "email": "ipapav@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1790/1192-ipapav-2.jpg"
+        },
+        {
+          "slug": "kpapado",
+          "name": {
+            "el": {
+              "first": "Κωνσταντίνος",
+              "last": "Παπαδόπουλος"
+            },
+            "en": {
+              "first": "Konstantinos",
+              "last": "Papadopoulos"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.389",
+          "email": "kpapado@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1792/9478-grayscale-300x300xc-2.jpg"
+        },
+        {
+          "slug": "klerip",
+          "name": {
+            "el": {
+              "first": "Δόξα",
+              "last": "Παπακωνσταντίνου"
+            },
+            "en": {
+              "first": "Doxa",
+              "last": "Papakonstantinou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.403",
+          "email": "klerip@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1801/28613-DOXA3-2.jpg"
+        },
+        {
+          "slug": "platsidu",
+          "name": {
+            "el": {
+              "first": "Μαρία",
+              "last": "Πλατσίδου"
+            },
+            "en": {
+              "first": "Maria",
+              "last": "Platsidou"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.384",
+          "email": "platsidou@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1779/1209-platsidu-2.jpg"
+        },
+        {
+          "slug": "hproios",
+          "name": {
+            "el": {
+              "first": "Χαρίκλεια",
+              "last": "Πρώιου"
+            },
+            "en": {
+              "first": "Hariklia",
+              "last": "Proios"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.630",
+          "email": "hproios@uom.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1799/1188-hproios-2.jpg"
+        },
+        {
+          "slug": "nfachantidis",
+          "name": {
+            "el": {
+              "first": "Νικόλαος",
+              "last": "Φαχαντίδης"
+            },
+            "en": {
+              "first": "Nikolaos",
+              "last": "Fachantidis"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.483",
+          "email": "nfachantidis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1797/10256-Fachantidis_340X340_-2.jpg"
+        },
+        {
+          "slug": "psalti-an",
+          "name": {
+            "el": {
+              "first": "Αναστασία",
+              "last": "Ψάλτη"
+            },
+            "en": {
+              "first": "Αναστασία",
+              "last": "Ψάλτη"
+            }
+          },
+          "rank": {
+            "el": "Καθηγητές",
+            "en": "Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.863",
+          "email": "psalti.an@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/11267/21538-psalti-photo-2.jpg"
+        },
+        {
+          "slug": "staboulis",
+          "name": {
+            "el": {
+              "first": "Σταμπουλής Μιλτιάδης",
+              "last": "†"
+            },
+            "en": {
+              "first": "Miltiadis",
+              "last": "Stampoulis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.621",
+          "email": "staboulis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1789/4597-staboulis-2.png"
+        },
+        {
+          "slug": "varsamis",
+          "name": {
+            "el": {
+              "first": "Παναγιώτης",
+              "last": "Βαρσάμης"
+            },
+            "en": {
+              "first": "Panagiotis",
+              "last": "Varsamis"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.360",
+          "email": "varsamis@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1809/1698-varsamis-2.jpg"
+        },
+        {
+          "slug": "egouleta",
+          "name": {
+            "el": {
+              "first": "Ειρήνη",
+              "last": "Γουλετά"
+            },
+            "en": {
+              "first": "Eirini",
+              "last": "Gouleta"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.848",
+          "email": "egouleta@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1802/10488-Eirini_Gouleta-2.jpg"
+        },
+        {
+          "slug": "csyriop",
+          "name": {
+            "el": {
+              "first": "Χριστίνα",
+              "last": "Συριοπούλου-Δελλή"
+            },
+            "en": {
+              "first": "Christine",
+              "last": "Syriopoulou-Delli"
+            }
+          },
+          "rank": {
+            "el": "Αναπληρωτές Καθηγητές",
+            "en": "Associate Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.381",
+          "email": "csyriop@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1796/3042-Syriopoulou_ed-2.jpg"
+        },
+        {
+          "slug": "giannouli",
+          "name": {
+            "el": {
+              "first": "Βασιλική",
+              "last": "Γιαννούλη"
+            },
+            "en": {
+              "first": "Vasiliki",
+              "last": "Giannouli"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.335",
+          "email": "giannouli@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1798/9538-IMG_20210311_100705-2.jpg"
+        },
+        {
+          "slug": "antodimi",
+          "name": {
+            "el": {
+              "first": "Αντώνιος",
+              "last": "Δημητρίου"
+            },
+            "en": {
+              "first": "Αντώνιος",
+              "last": "Δημητρίου"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.497",
+          "email": "antodimi@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/18798/27880-Dimitriou_small_Beyond_7-2.jpg"
+        },
+        {
+          "slug": "apamp",
+          "name": {
+            "el": {
+              "first": "Αναστασία",
+              "last": "Παμπούρη"
+            },
+            "en": {
+              "first": "Anastasia",
+              "last": "Pampouri"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.386",
+          "email": "apamp@uom.edu.gr",
+          "photo": "https://www.uom.gr/assets/site/public/nodes/1807/8457-Pampouri1120-2.jpg"
+        },
+        {
+          "slug": "sitziouki",
+          "name": {
+            "el": {
+              "first": "Μαρία",
+              "last": "Συτζιούκη"
+            },
+            "en": {
+              "first": "Μαρία",
+              "last": "Συτζιούκη"
+            }
+          },
+          "rank": {
+            "el": "Επίκουροι Καθηγητές",
+            "en": "Assistant Professors"
+          },
+          "roles": [],
+          "phone": "2310 891.771",
+          "email": "sitziouki@uom.edu.gr",
+          "photo": null
+        }
+      ]
+    }
+  }
+}

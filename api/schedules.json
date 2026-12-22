@@ -1,0 +1,236 @@
+{
+  "updatedAt": "2026-12-20T17:55:52.362Z",
+  "departments": {
+    "dai": {
+      "semester": {
+        "page": "https://www.uom.gr/dai/programma-didaskalias-13140",
+        "files": [
+          {
+            "title": "Πρόγραμμα Διδασκαλίας Χειμερινού Εξαμήνου 2026-2027",
+            "file": "files/schedules/dai-9518f7df47.pdf",
+            "source": "https://docs.google.com/spreadsheets/d/16UzzLhKiCZ2UWSvCCkPmFSX1ZqZy7SHI44BDgGB4Xkg/edit?gid=1481598977#gid=1481598977"
+          }
+        ]
+      },
+      "exam": {
+        "page": "https://www.uom.gr/dai/programma-eksetaseon",
+        "files": [
+          {
+            "title": "Πρόγραμμα εξετάσεων Ιανουαρίου 2027",
+            "file": "files/schedules/dai-5335ef6866.pdf",
+            "source": "https://docs.google.com/spreadsheets/d/1ii9SamRs7RFQYgwMrOOw8vSubkH22Os7XE7OjosIlHk/edit?gid=0#gid=0"
+          }
+        ]
+      }
+    },
+    "eco": {
+      "semester": {
+        "page": "https://www.uom.gr/eco/orologia-programmata-mathhmaton",
+        "files": [
+          {
+            "title": "ΩΡΟΛΟΓΙΟ ΠΡΟΓΡΑΜΜΑ ΔΙΔΑΣΚΑΛΙΑΣ ΧΕΙΜΕΡΙΝΟΥ ΕΞΑΜΗΝΟΥ ΑΚΑΔ. ΕΤΟΥΣ 2026-2027 ημερομηνία αναρτησης 2_10_26",
+            "file": "files/schedules/eco-ad2e7237bf.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/3653/31267-programmadidaskalias_2026_2027.pdf"
+          },
+          {
+            "title": "ΩΡΟΛΟΓΙΟ ΠΡΟΓΡΑΜΜΑ ΔΙΔΑΣΚΑΛΙΑΣ ΧΕΙΜΕΡΙΝΟΥ ΕΞΑΜΗΝΟΥ 2026_2027 (ΜΕ ΠΡΟΒΛΕΨΗ ΠΡΟΣΒΑΣΙΜΟΤΗΤΑΣ)",
+            "file": "files/schedules/eco-4819b82b27.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/3653/31072-%CE%9F%CE%95_31014-TEACHING_PROGRAME_WINTER_2026.pdf"
+          }
+        ]
+      },
+      "exam": {
+        "page": "https://www.uom.gr/eco/programmata-eksetaseon",
+        "files": [
+          {
+            "title": "ΠΡΟΓΡΑΜΜΑ ΕΞΕΤΑΣΤΙΚΗΣ ΙΑΝΟΥΑΡΙΟΥ_ΦΕΒΡΟΥΑΡΙΟΥ 2027",
+            "file": "files/schedules/eco-9eee91ae45.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/3654/32200-%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91_%CE%95%CE%9E%CE%95%CE%A4%CE%91%CE%A3%CE%A4%CE%99%CE%9A%CE%97%CE%A3_%CE%99%CE%91%CE%9D%CE%9F%CE%A5%CE%91%CE%A1%CE%99%CE%9F%CE%A5_%CE%A6%CE%95%CE%92%CE%A1%CE%9F%CE%A5%CE%91%CE%A1%CE%99%CE%9F%CE%A5_2027_04_12_2027.pdf"
+          },
+          {
+            "title": "ΕΜΒΟΛΙΜΗ ΕΞΕΤΑΣΤΙΚΗ ΙΑΝΟΥΑΡΙΟΥ_ΦΕΒΡΟΥΑΡΙΟΥ 2027",
+            "file": "files/schedules/eco-589a0d0ace.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/3654/32166-emvolimi_27.pdf"
+          }
+        ]
+      }
+    },
+    "ba": {
+      "semester": {
+        "page": "https://www.uom.gr/ba/orologio-programma-didaskalias-akad-etoys-2026-2027",
+        "files": [
+          {
+            "title": "ΩΡΟΛΟΓΙΟ ΠΡΟΓΡΑΜΜΑ ΔΙΔΑΣΚΑΛΙΑΣ ΧΕΙΜΕΡΙΝΟΥ ΕΞΑΜΗΝΟΥ ΑΚΑΔ. ΕΤΟΥΣ 2026-2027",
+            "file": "files/schedules/ba-5e39111417.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/16124/31841-2026-2027_xeimerino_ode.pdf"
+          }
+        ]
+      },
+      "exam": {
+        "page": "https://www.uom.gr/ba/programma-eksetastikhs-xeimerinoy-eksamhnoy-2026-2027",
+        "files": [
+          {
+            "title": "ΠΡΟΓΡΑΜΜΑ ΕΞΕΤΑΣΤΙΚΗΣ χειμερινού εξαμήνου 2026-2027 (*νέο*)",
+            "file": "files/schedules/ba-0ba026e1b7.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/21143/32455-%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91_%CE%95%CE%9E%CE%95%CE%A4%CE%91%CE%A3%CE%A4%CE%99%CE%9A%CE%97%CE%A3_%CF%87%CE%B5%CE%B9%CE%BC%CE%B5%CF%81%CE%B9%CE%BD%CE%BF%CF%8D_%CE%B5%CE%BE%CE%B1%CE%BC%CE%AE%CE%BD%CE%BF%CF%85_2026-2027_%CE%BD%CE%AD%CE%BF.pdf"
+          }
+        ]
+      }
+    },
+    "fin": {
+      "semester": {
+        "page": "https://www.uom.gr/fin/orologio-programma",
+        "files": [
+          {
+            "title": "Χειμερινό εξάμηνο 2026-2027",
+            "file": "files/schedules/fin-95438344da.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/5180/32013-accfin-orologio-xeimerino-2026-2027-20261118.pdf"
+          },
+          {
+            "title": "Χειμερινό εξάμηνο - ακαδημαϊκό έτος 2026-2027 (έκδοση για προσβασιμότητα)",
+            "file": "files/schedules/fin-f9e68c50b2.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/5180/31277-accfin-orologio-xeimerino-amea-2026-2027-20261006.pdf"
+          }
+        ]
+      },
+      "exam": {
+        "page": "https://www.uom.gr/fin/eksetaseis",
+        "files": [
+          {
+            "title": "Πρόγραμμα Εξετάσεων - Ιανουάριος-Φεβρουάριος 2027",
+            "file": "files/schedules/fin-c26c6315c3.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4975/32244-accfin-exams-xeimerino-2026-2027-20261207.pdf"
+          }
+        ]
+      }
+    },
+    "ies": {
+      "semester": {
+        "page": "https://www.uom.gr/ies/orologio-programma",
+        "files": [
+          {
+            "title": "ΠΡΟΓΡΑΜΜΑ ΔΙΔΑΣΚΑΛΙΑΣ ΧΕΙΜΕΡΙΝΟΥ ΕΞΑΜΗΝΟΥ 2026-2027",
+            "file": "files/schedules/ies-fb2848a014.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4549/31214-2026-27_xeimerino_ex.pdf"
+          },
+          {
+            "title": "Προσβάσιμο Ωρολόγιο Πρόγραμμα Χειμερινού Εξαμήνου 2026 - 2027",
+            "file": "files/schedules/ies-0cc582af19.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4549/31212-31116-2026-27_xeimerino_des.pdf"
+          }
+        ]
+      },
+      "exam": {
+        "page": "https://www.uom.gr/ies/programma-eksetaseon",
+        "files": [
+          {
+            "title": "Ορθή επανάληψη - ΠΡΟΓΡΑΜΜΑ ΕΞΕΤΑΣΤΙΚΗΣ ΠΕΡΙΟΔΟΥ ΙΑΝΟΥΑΡΙΟΥ- ΦΕΒΡΟΥΑΡΙΟΥ ΑΚΑΔ. ΕΤΟΥΣ 2026-27",
+            "file": "files/schedules/ies-d38de68ae8.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4550/32441-exetastiki_fev_2027.pdf"
+          },
+          {
+            "title": "Ορθή επανάληψη - ΠΡΟΓΡΑΜΜΑ ΠΤΥΧΙΑΚΗΣ ΕΞΕΤΑΣΤΙΚΗΣ ΠΕΡΙΟΔΟΥ ΙΑΝΟΥΑΡΙΟΥ- ΦΕΒΡΟΥΑΡΙΟΥ ΑΚΑΔ. ΕΤΟΥΣ 2026-27",
+            "file": "files/schedules/ies-918954c967.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4550/32450-ptyxiaki_exetastiki_fev_2027.pdf"
+          }
+        ]
+      }
+    },
+    "bso": {
+      "semester": {
+        "page": "https://www.uom.gr/bso/orologio-programma",
+        "files": [
+          {
+            "title": "ΩΡΟΛΟΓΙΟ ΠΡΟΓΡΑΜΜΑ ΧΕΙΜΕΡΙΝΟΥ ΕΞΑΜΗΝΟΥ 2026-2027",
+            "file": "files/schedules/bso-78443d11c9.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4635/32291-%CE%A9%CE%A1%CE%9F%CE%9B%CE%9F%CE%93%CE%99%CE%9F_%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91_%CE%A7%CE%95%CE%99%CE%9C_%CE%95%CE%9E%CE%91%CE%9C%CE%97%CE%9D%CE%9F%CE%A5_2026-2027_%CF%84%CE%B5%CE%BB.pdf"
+          }
+        ]
+      },
+      "exam": {
+        "page": "https://www.uom.gr/bso/programma-eksetaseon",
+        "files": [
+          {
+            "title": "ΠΡΟΓΡΑΜΜΑ ΕΞΕΤΑΣΤΙΚΗΣ ΧΕΙΜΕΡΙΝΟΥ ΕΞΑΜΗΝΟΥ ΑΚ. ΕΤΟΥΣ 2026-2027",
+            "file": "files/schedules/bso-f6f0f2d843.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4636/32423-%CE%A4%CE%95%CE%9B%CE%99%CE%9A%CE%9F_%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91_%CE%95%CE%9E%CE%95%CE%A4%CE%91%CE%A3%CE%95%CE%A9%CE%9D_%CE%99%CE%91%CE%9D_16_12_2026.pdf"
+          }
+        ]
+      }
+    },
+    "msa": {
+      "semester": {
+        "page": "https://www.uom.gr/msa/orologio-programma",
+        "files": [
+          {
+            "title": "ΠΡΟΓΡΑΜΜΑ ΧΕΙΜΕΡΙΝΟΥ ΕΞΑΜΗΝΟΥ 2026-27",
+            "file": "files/schedules/msa-abc7869512.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/1381/31346-%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91_%CE%A7%CE%95%CE%99%CE%9C_2026.pdf"
+          }
+        ]
+      },
+      "exam": {
+        "page": "https://www.uom.gr/msa/programma-eksetaseon",
+        "files": [
+          {
+            "title": "Πρόγραμμα Χειμερινού Εξαμήνου",
+            "file": "files/schedules/msa-3cf216b7b2.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/1382/32395-Programma_Exetastikhs_Heimerinou_Examinou_2026-2027.pdf"
+          }
+        ]
+      }
+    },
+    "esp": {
+      "semester": {
+        "page": "https://www.uom.gr/esp/orologio-programma-didaskalias",
+        "files": [
+          {
+            "title": "Ωρολόγιο Πρόγραμμα Διδασκαλίας Χειμερινού Εξαμήνου 2026-2027",
+            "file": "files/schedules/esp-9a50ff2f72.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/5233/31419-%CE%A9%CE%A1%CE%9F%CE%9B%CE%9F%CE%93%CE%99%CE%9F_%CE%A7%CE%95%CE%99%CE%9C%CE%95%CE%A1%CE%99%CE%9D%CE%9F_2026-2027_1_xlsx.pdf"
+          },
+          {
+            "title": "Ωρολόγιο Πρόγραμμα Διδασκαλίας Εαρινού Εξαμήνου 2025-2026",
+            "file": "files/schedules/esp-96d1af831c.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/5233/28222-orologio_earno_2025_26new.pdf"
+          },
+          {
+            "title": "ΩΡΟΛΟΓΙΟ ΠΡΟΓΡΑΜΜΑ ΔΙΔΑΣΚΑΛΙΑΣ ΕΑΡΙΝΟΥ ΕΞΑΜΗΝΟΥ 2025-2026 (ΠΡΟΣΒΑΣΙΜΗ ΕΚΔΟΣΗ)",
+            "file": "files/schedules/esp-0bff9e82a4.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/5233/28767-Orologio_earnou_2025_2026_prosvasimo.pdf"
+          },
+          {
+            "title": "Ωρολόγιο Πρόγραμμα Διδασκαλίας Χειμερινού Εξαμήνου 2025-2026",
+            "file": "files/schedules/esp-1d30c18e96.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/5233/26475-orologio_xeimerino_2025_26_n.pdf"
+          }
+        ]
+      },
+      "exam": {
+        "page": "https://www.uom.gr/esp/programma-eksetastikhs",
+        "files": [
+          {
+            "title": "Εξεταστική Ιανουαρίου-Φεβρουαρίου 2027",
+            "file": "files/schedules/esp-7369d51183.pdf",
+            "source": "https://www.uom.gr/assets/site/content/adm-17/%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91_%CE%95%CE%9E%CE%95%CE%A4%CE%91%CE%A3%CE%A4%CE%99%CE%9A%CE%97%CE%A3_%CE%99%CE%91%CE%9D_%CE%A6%CE%95%CE%92.2027-.pdf"
+          },
+          {
+            "title": "Πτυχιακή Εξεταστική Ιανουαρίου 2027",
+            "file": "files/schedules/esp-5bd519974a.pdf",
+            "source": "https://www.uom.gr/assets/site/content/adm-17/%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91_%CE%A0%CE%A4%CE%A5%CE%A7%CE%99%CE%91%CE%9A%CE%97%CE%A3_%CE%95%CE%9E%CE%95%CE%A4%CE%91%CE%A3%CE%A4%CE%99%CE%9A%CE%97%CE%A3_.2027.pdf"
+          },
+          {
+            "title": "Εξεταστική Σεπτεμβρίου 2026",
+            "file": "files/schedules/esp-94476207e8.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4865/30083-%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91_%CE%95%CE%9E%CE%95%CE%A4%CE%91%CE%A3%CE%A4%CE%99%CE%9A%CE%97%CE%A3_%CE%A3%CE%95%CE%A0%CE%A4%CE%95%CE%9C%CE%92%CE%A1%CE%99%CE%9F%CE%A5_2026_6.pdf"
+          },
+          {
+            "title": "Πτυχιακή Εξεταστική Ιουνίου 2026",
+            "file": "files/schedules/esp-98bb8d1915.pdf",
+            "source": "https://www.uom.gr/assets/site/public/nodes/4865/29160-programma_ptyxiakis_eksetastikis_ioynios2026_xlsx.pdf"
+          }
+        ]
+      }
+    }
+  }
+}

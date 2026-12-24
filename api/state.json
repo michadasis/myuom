@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T12:17:16.121Z",
-  "blockedAt": "2026-12-23T12:17:16.119Z",
+  "updatedAt": "2026-12-24T12:27:17.964Z",
+  "blockedAt": "2026-12-24T12:27:17.963Z",
   "done": {
     "staff:dai": "2026-12-20T17:55:52.355Z",
     "staff:eco": "2026-12-20T17:55:52.355Z",
@@ -18,7 +18,7 @@
     "schedules:bso": "2026-12-20T17:55:52.362Z",
     "schedules:msa": "2026-12-20T17:55:52.362Z",
     "schedules:esp": "2026-12-20T17:55:52.362Z",
-    "news:dai": "2026-12-20T19:27:18.256Z",
+    "news:dai": "2026-12-24T12:25:17.035Z",
     "graduation:dai": "2026-12-20T19:25:49.421Z",
     "secretariat:dai": "2026-12-22T22:47:31.331Z",
     "clubs": "2026-12-20T18:53:38.207Z",
@@ -35,6 +35,11 @@
     "club:https://www.uom.gr/isot-amea/ethelontismos": "2026-12-20T18:53:38.207Z",
     "club:https://www.uom.gr/rhtorikos-omilos-legein": "2026-12-20T18:53:38.207Z",
     "club:https://www.uom.gr/skakistikh-omada-pamak": "2026-12-20T18:53:38.207Z",
-    "club:https://www.uom.gr/syllogos-foithton-20669": "2026-12-20T18:53:38.207Z"
+    "club:https://www.uom.gr/syllogos-foithton-20669": "2026-12-20T18:53:38.207Z",
+    "news:eco": "2026-12-24T12:25:40.927Z",
+    "news:ba": "2026-12-24T12:26:04.957Z",
+    "news:fin": "2026-12-24T12:26:28.934Z",
+    "news:ies": "2026-12-24T12:26:52.974Z",
+    "news:bso": "2026-12-24T12:27:08.683Z"
   }
 }

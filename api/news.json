@@ -1,9 +1,46 @@
 {
-  "updatedAt": "2026-12-20T19:27:18.256Z",
+  "updatedAt": "2026-12-24T12:27:08.706Z",
   "departments": {
     "dai": {
       "source": "https://www.uom.gr/dai",
       "posts": [
+        {
+          "id": "21304",
+          "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος του Τμήματος Εφαρμοσμένης Πληροφορικής για το εαρινό εξάμηνο ακαδ. έτος 2026-2027 στο Πλαίσιο της Πράξης, με τίτλο \"Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακαδ. έτος 2026-2027\" (κώδικος MIS: 6057496)",
+          "url": "https://www.uom.gr/21304-prosklhsh-ekdhloshs-endiaferontos-toy-tmhmatos-efarmosmenhs-plhroforikhs-gia-to-earino-eksamhno-akad-etos-2026-2027-sto-plaisio-ths-prakshs-me-t",
+          "date": "2026-12-23T12:16:44",
+          "body": {
+            "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος του Τμήματος Εφαρμοσμένης Πληροφορικής για το εαρινό εξάμηνο ακαδ. έτος 2026-2027 στο Πλαίσιο της Πράξης, με τίτλο \"Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακαδ. έτος 2026-2027\" (κώδικος MIS: 6057496)",
+            "text": [
+              "Δημοσίευση Πρόσκλησης Εκδήλωσης Ενδιαφέροντος του Τμήματος Εφαρμοσμένης Πληροφορική για την υποβολή αιτήσεων από νέους Επιστήμονες Κατόχους Διδακτορικού για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496) στο Πρόγραμμα «Ανθρώπινο Δυναμικό και Κοινωνική Συνοχή 2021-2027» (Κωδικός Πρόσκλησης: ΕΚΠ30), που συγχρηματοδοτείται από την Ευρωπαϊκή Ένωση (Ευρωπαϊκό Κοινωνικό Ταμείο (ΕΚΤ) και από Εθνικούς Πόρους, με δικαιούχο τον Ειδικό Λογαριασμό Κονδυλίων Έρευνας του Πανεπιστημίου Μακεδονίας.",
+              "Για την υποβολή αίτησης πατήστε εδώ: https://calls.elke.uom.gr/call/20261216-3026b228"
+            ],
+            "files": [],
+            "links": [
+              {
+                "title": "https://calls.elke.uom.gr/call/20261216-3026b228",
+                "url": "https://calls.elke.uom.gr/call/20261216-3026b228"
+              }
+            ]
+          }
+        },
+        {
+          "id": "21261",
+          "title": "Πρόσκληση δημόσιας υποστήριξης διδακτορικής διατριβής, Βασίλειου Τσιάβου",
+          "url": "https://www.uom.gr/21261-prosklhsh-dhmosias-yposthrikshs-didaktorikhs-diatribhs-basileioy-tsiaboy",
+          "date": "2026-12-21T11:18:50",
+          "body": {
+            "title": "Πρόσκληση δημόσιας υποστήριξης διδακτορικής διατριβής, Βασίλειου Τσιάβου",
+            "text": [],
+            "files": [
+              {
+                "title": "Πρόσκληση δημόσιας υποστήριξης διδακτορικής διατριβής, Βασίλειου Τσιάβου",
+                "url": "https://www.uom.gr/assets/site/content/adm-15/Tsiavos_PhdThesisDefense.pdf"
+              }
+            ],
+            "links": []
+          }
+        },
         {
           "id": "21254",
           "title": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ ΓΙΑ ΤΗΝ ΠΡΟΣΛΗΨΗ ΕΝΤΕΤΑΛΜΕΝΩΝ ΔΙΔΑΣΚΟΝΤΩΝ ΒΑΣΕΙ ΤΟΥ ν. 4957/2022 (άρθρο 173) ΣΤΟ ΤΜΗΜΑ ΕΦΑΡΜΟΣΜΕΝΗΣ ΠΛΗΡΟΦΟΡΙΚΗΣ ΤΗΣ ΣΧΟΛΗΣ ΕΠΙΣΤΗΜΩΝ ΠΛΗΡΟΦΟΡΙΑΣ ΤΟΥ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΜΑΚΕΔΟΝΙΑΣ, ΕΑΡΙΝΟ ΕΞΑΜΗΝΟ 2026-27",
@@ -95,19 +132,512 @@
           "url": "https://www.uom.gr/21061-programma-kai-odhgies-dieksagoghs-katatakthrion-eksetaseon-akadhmaikoy-etoys-2026-2027",
           "date": "2026-11-20T13:25:37",
           "body": null
+        }
+      ]
+    },
+    "eco": {
+      "source": "https://www.uom.gr/eco",
+      "posts": [
+        {
+          "id": "21280",
+          "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος του Τμήματος Οικονομικών Επιστημών για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496)",
+          "url": "https://www.uom.gr/21280-prosklhsh-ekdhloshs-endiaferontos-toy-tmhmatos-oikonomikon-episthmon-gia-to-earino-eksamhno-akad-etoys-2026-2027-sto-plaisio-ths-prakshs-me-titl",
+          "date": "2026-12-22T11:05:43",
+          "body": {
+            "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος του Τμήματος Οικονομικών Επιστημών για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496)",
+            "text": [
+              "Δημοσίευση Πρόσκλησης Εκδήλωσης Ενδιαφέροντος του Τμήματος Οικονομικών Επιστημών για την υποβολή αιτήσεων από νέους Επιστήμονες Κατόχους Διδακτορικού για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496) στο Πρόγραμμα «Ανθρώπινο Δυναμικό και Κοινωνική Συνοχή 2021-2027» (Κωδικός Πρόσκλησης: ΕΚΠ30), που συγχρηματοδοτείται από την Ευρωπαϊκή Ένωση (Ευρωπαϊκό Κοινωνικό Ταμείο (ΕΚΤ) και από Εθνικούς Πόρους, με δικαιούχο τον Ειδικό Λογαριασμό Κονδυλίων Έρευνας του Πανεπιστημίου Μακεδονίας.",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 1: ΟΙΚΟΝΟΜΙΚΗ ΑΝΑΠΤΥΞΗ, πατήστε εδώ: https://calls.elke.uom.gr/call/20261216-3396b228",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 2: ΠΕΡΙΦΕΡΕΙΑΚΗ ΟΙΚΟΝΟΜΙΚΗ, πατήστε εδώ: https://calls.elke.uom.gr/call/20261218-6176b258",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 3: ΠΟΣΟΤΙΚΕΣ ΜΕΘΟΔΟΙ ΣΤΑ ΟΙΚΟΝΟΜΙΚΑ, πατήστε εδώ: https://calls.elke.uom.gr/call/20261218-3536b258",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 4: ΟΙΚΟΝΟΜΙΚΑ ΤΩΝ ΜΕΤΑΦΟΡΩΝ, πατήστε εδώ: https://calls.elke.uom.gr/call/20261218-7606b258",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 5: ΟΙΚΟΝΟΜΙΚΑ ΤΟΥ ΠΕΡΙΒΑΛΛΟΝΤΟΣ, πατήστε εδώ: https://calls.elke.uom.gr/call/20261218-9646b258",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 6: ΔΙΕΘΝΗ ΟΙΚΟΝΟΜΙΚΑ, πατήστε εδώ: https://calls.elke.uom.gr/call/20261218-4066b258"
+            ],
+            "files": [],
+            "links": [
+              {
+                "title": "https://calls.elke.uom.gr/call/20261216-3396b228",
+                "url": "https://calls.elke.uom.gr/call/20261216-3396b228"
+              },
+              {
+                "title": "20260722-5946a606",
+                "url": "https://calls.elke.uom.gr/call/20260722-5946a606"
+              },
+              {
+                "title": "https://calls.elke.uom.gr/call/20261218-6176b258",
+                "url": "https://calls.elke.uom.gr/call/20261218-6176b258"
+              },
+              {
+                "title": "https://calls.elke.uom.gr/call/20261218-3536b258",
+                "url": "https://calls.elke.uom.gr/call/20261218-3536b258"
+              },
+              {
+                "title": "https://calls.elke.uom.gr/call/20261218-7606b258",
+                "url": "https://calls.elke.uom.gr/call/20261218-7606b258"
+              },
+              {
+                "title": "https://calls.elke.uom.gr/call/20261218-9646b258",
+                "url": "https://calls.elke.uom.gr/call/20261218-9646b258"
+              },
+              {
+                "title": "https://calls.elke.uom.gr/call/20261218-4066b258",
+                "url": "https://calls.elke.uom.gr/call/20261218-4066b258"
+              }
+            ]
+          }
         },
         {
-          "id": "21028",
-          "title": "Προκήρυξη μίας (1) θέσης Δ.Ε.Π. στη βαθμίδα του ΚΑΘΗΓΗΤΗ ΠΡΩΤΗΣ ΒΑΘΜΙΔΑΣ με γνωστικό αντικείμενο \"ΤΕΧΝΟΛΟΓΙΑ ΛΟΓΙΣΜΙΚΟΥ\" στη ΣΧΟΛΗ ΕΠΙΣΤΗΜΩΝ ΠΛΗΡΟΦΟΡΙΑΣ - ΤΜΗΜΑ ΕΦΑΡΜΟΣΜΕΝΗΣ ΠΛΗΡΟΦΟΡΙΚΗΣ",
-          "url": "https://www.uom.gr/21028-prokhryksh-mias-1-theshs-d-e-p-sth-bathmida-toy-kathhghth-proths-bathmidas-me-gnostiko-antikeimeno-texnologia-logismikoy-sth-sxolh-episthmon-plh",
-          "date": "2026-11-18T13:37:13",
+          "id": "21266",
+          "title": "Κατάλογος φοιτητών/τριών του Τμήματος Οικονομικών Επιστημών που διαγράφονται λόγω συμπλήρωσης της ανώτατης διάρκειας φοίτησης.",
+          "url": "https://www.uom.gr/21266-katalogos-foithton-trion-toy-tmhmatos-oikonomikon-episthmon-poy-diagrafontai-logo-symplhroshs-ths-anotaths-diarkeias-foithshs",
+          "date": "2026-12-21T13:20:33",
+          "body": {
+            "title": "Κατάλογος φοιτητών/τριών του Τμήματος Οικονομικών Επιστημών που διαγράφονται λόγω συμπλήρωσης της ανώτατης διάρκειας φοίτησης.",
+            "text": [
+              "Οι αναγραφόμενοι/ες στον επισυναπτόμενο Κατάλογο, φοιτητές/φοιτήτριες, διαγράφονται αυτοδικαίως από το Τμήμα Οικονομικών Επιστημών της Σχολής Οικονομικών και Περιφερειακών Σπουδών του Πανεπιστημίου Μακεδονίας, από 22-12-2025 λόγω υπέρβασης της ανώτατης διάρκειας φοίτησης. Ο συνημμένος οριστικός κατάλογος διαγραφέντων φοιτητών/φοιτητριών επέχει θέση διαπιστωτικής πράξης διαγραφής αποστέλλεται στη Γενική Διεύθυνση Ανώτατης Εκπαίδευσης του Υ.ΠΑΙ.Θ.Α. foitmer@minedu.gov.gr",
+              "Οι αναγραφόμενοι/ες στον επισυναπτόμενο κατάλογο, έχουν τη δυνατότητα άσκησης αίτησης θεραπείας, εφόσον το επιθυμούν, εντός δέκα (10) ημερολογιακών ημερών από την παρούσα ανακοίνωση. Η αίτηση υποβάλλεται ηλεκτρονικά στην Γραμματεία του Τμήματος στην διεύθυνση: ecosecr@uom.edu.gr",
+              "Επισημαίνεται ότι η αίτηση θεραπείας μπορεί να υποβληθεί αποκλειστικά για λόγους που άπτονται της μη συνδρομής των προϋποθέσεων διαγραφής στο πρόσωπο του φοιτητή/τριας. Αιτήματα που αφορούν λόγους εκτός των ανωτέρω απορρίπτονται ως απαράδεκτα. Αιτήσεις θεραπείας που υποβάλλονται μετά την παρέλευση της προθεσμίας δεν εξετάζονται."
+            ],
+            "files": [],
+            "links": []
+          }
+        },
+        {
+          "id": "21260",
+          "title": "Απονομή τιμητικού τίτλου «Μνήμης Χάριν» εκλιπόντος φοιτητή Χατζηβασιλείου Γεώργιου",
+          "url": "https://www.uom.gr/21260-aponomh-timhtikoy-titloy-mnhmhs-xarin-eklipontos-foithth-xatzhbasileioy-georgioy",
+          "date": "2026-12-21T09:30:02",
           "body": null
         },
         {
-          "id": "21027",
-          "title": "Προκήρυξη μίας (1) θέσης Δ.Ε.Π. στη βαθμίδα του ΑΝΑΠΛΗΡΩΤΗ ΚΑΘΗΓΗΤΗ ΠΡΩΤΗΣ ΒΑΘΜΙΔΑΣ με γνωστικό αντικείμενο \"ΜΗΧΑΝΙΚΗ ΜΑΘΗΣΗ\", στη ΣΧΟΛΗ ΕΠΙΣΤΗΜΩΝ ΠΛΗΡΟΦΟΡΙΑΣ - ΤΜΗΜΑ ΕΦΑΡΜΟΣΜΕΝΗΣ ΠΛΗΡΟΦΟΡΙΚΗΣ",
-          "url": "https://www.uom.gr/21027-prokhryksh-mias-1-theshs-d-e-p-sth-bathmida-toy-anaplhroth-kathhghth-proths-bathmidas-me-gnostiko-antikeimeno-mhxanikh-mathhsh-sth-sxolh-episthm",
-          "date": "2026-11-18T13:34:47",
+          "id": "21256",
+          "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος για την Πρόσληψη Εντεταλμένων Διδασκόντων βάσει του ν. 4957/2022 (άρθρο 173) στο Τμήμα Οικονομικών Επιστήμων της Σχολής Οικονομικών και Περιφερειακών Σπουδών του Πανεπιστημίου Μακεδονίας",
+          "url": "https://www.uom.gr/21256-prosklhsh-ekdhloshs-endiaferontos-gia-thn-proslhpsh-entetalmenon-didaskonton-basei-toy-n-4957-2022-arthro-173-sto-tmhma-oikonomikon-episthmon-th",
+          "date": "2026-12-18T13:55:12",
+          "body": null
+        },
+        {
+          "id": "21241",
+          "title": "Πρόσκληση στο σεμινάριο του κ. Πέτρου Βαρθαλίτη με θέμα: “Global Intangible capital and inequality: A two country heterogeneous agents framework„",
+          "url": "https://www.uom.gr/21241-prosklhsh-sto-seminario-toy-k-petroy-barthalith-me-thema-global-intangible-capital-and-inequality-a-two-country-heterogeneous-agents-framework",
+          "date": "2026-12-16T10:55:00",
+          "body": null
+        },
+        {
+          "id": "21232",
+          "title": "Πρόσκληση σε Δημόσια υποστήριξη της διδακτορικής διατριβής της υποψήφιας διδάκτορος του Τμήματος Οικονομικών Επιστημών του Πανεπιστημίου Μακεδονίας, Μ. Καράνταλη.",
+          "url": "https://www.uom.gr/21232-prosklhsh-se-dhmosia-yposthriksh-ths-didaktorikhs-diatribhs-ths-ypopshfias-didaktoros-toy-tmhmatos-oikonomikon-episthmon-toy-panepisthmioy-maked",
+          "date": "2026-12-14T09:34:38",
+          "body": null
+        },
+        {
+          "id": "21208",
+          "title": "Πρόσκληση στο σεμινάριο του κ. Κωνσταντίνου Θεοχαρόπουλου με θέμα: “A theory of the adverse effects of repression„",
+          "url": "https://www.uom.gr/21208-prosklhsh-sto-seminario-toy-k-konstantinoy-theoxaropoyloy-me-thema-a-theory-of-the-adverse-effects-of-repression",
+          "date": "2026-12-08T10:30:02",
+          "body": null
+        },
+        {
+          "id": "21201",
+          "title": "Πρόσκληση στη διάλεξη του Angelos G. Angelou στις 9/12/2026 με θέμα: ¨From Thessaloniki to Austin, Texas: Building a Tech Hub & Entrepreneurship¨",
+          "url": "https://www.uom.gr/21201-prosklhsh-sth-dialeksh-toy-angelos-g-angelou-stis-9-12-2026-me-thema-from-thessaloniki-to-austin-texas-building-a-tech-hub-entrepreneurship",
+          "date": "2026-12-07T15:57:43",
+          "body": null
+        },
+        {
+          "id": "21189",
+          "title": "Πρόσκληση συμμετοχής στο Πρόγραμμα της Πρεσβείας των Η.Π.Α. στην Αθήνα με τίτλο «AMBASSADORS FUND FOR SUMMER WORK TRAVEL (SWT) SCHOLARSHIP» για το καλοκαίρι του 2027",
+          "url": "https://www.uom.gr/21189-prosklhsh-symmetoxhs-sto-programma-ths-presbeias-ton-h-p-a-sthn-athhna-me-titlo-ambassadors-fund-for-summer-work-travel-swt-scholarship-gia-to-k",
+          "date": "2026-12-04T13:48:04",
+          "body": null
+        },
+        {
+          "id": "21074",
+          "title": "Πρόγραμμα Κατατακτήριων Εξετάσεων Ακαδημαϊκού Έτους 2026-2027",
+          "url": "https://www.uom.gr/21074-programma-katatakthrion-eksetaseon-akadhmaikoy-etoys-2026-2027",
+          "date": "2026-11-24T09:34:23",
+          "body": null
+        }
+      ]
+    },
+    "ba": {
+      "source": "https://www.uom.gr/ba",
+      "posts": [
+        {
+          "id": "21152",
+          "title": "Πρόγραμμα εξεταστικής χειμερινού εξαμήνου 2026-2027",
+          "url": "https://www.uom.gr/21152-programma-eksetastikhs-xeimerinoy-eksamhnoy-2026-2027",
+          "date": "2026-12-02T10:49:47",
+          "body": {
+            "title": "Πρόγραμμα εξεταστικής χειμερινού εξαμήνου 2026-2027",
+            "text": [
+              "Μπορείτε να ενημερωθείτε για το πρόγραμμα της εξεταστικής του χειμερινού εξαμήνου 2026-2027 εδώ."
+            ],
+            "files": [],
+            "links": [
+              {
+                "title": "εδώ",
+                "url": "https://www.uom.gr/ba/programma-eksetastikhs-xeimerinoy-eksamhnoy-2026-2027"
+              }
+            ]
+          }
+        },
+        {
+          "id": "21098",
+          "title": "ΠΡΟΓΡΑΜΜΑ ΚΑΤΑΤΑΚΤΗΡΙΩΝ ΕΞΕΤΑΣΕΩΝ ΟΔΕ 2026-2027",
+          "url": "https://www.uom.gr/21098-programma-katatakthrion-eksetaseon-ode-2026-2027",
+          "date": "2026-11-26T14:54:29",
+          "body": {
+            "title": "ΠΡΟΓΡΑΜΜΑ ΚΑΤΑΤΑΚΤΗΡΙΩΝ ΕΞΕΤΑΣΕΩΝ ΟΔΕ 2026-2027",
+            "text": [],
+            "files": [],
+            "links": []
+          }
+        },
+        {
+          "id": "21011",
+          "title": "ΟΡΚΩΜΟΣΙΑ ΤΜΗΜΑΤΟΣ ΟΔΕ ΤΗΝ ΤΕΤΑΡΤΗ 25 ΝΟΕΜΒΡΙΟΥ 2026 - ΩΡΕΣ ΤΕΛΕΤΩΝ",
+          "url": "https://www.uom.gr/21011-orkomosia-tmhmatos-ode-thn-tetarth-25-noembrioy-2026-ores-teleton",
+          "date": "2026-11-13T12:33:13",
+          "body": null
+        },
+        {
+          "id": "20982",
+          "title": "Εγγραφές Ειδικής κατηγορίας των πληγέντων από φυσικές καταστροφές - ακαδ. έτος 2026-2027",
+          "url": "https://www.uom.gr/20982-eggrafes-eidikhs-kathgorias-ton-plhgenton-apo-fysikes-katastrofes-akad-etos-2026-2027",
+          "date": "2026-11-10T13:19:17",
+          "body": null
+        },
+        {
+          "id": "20981",
+          "title": "Ηλεκτρονική υποβολή δικαιολογητικών για εγγραφή Αθλητών/τριών - ακαδ. έτος 2026-2027",
+          "url": "https://www.uom.gr/20981-hlektronikh-ypobolh-dikaiologhtikon-gia-eggrafh-athlhton-trion-akad-etos-2026-2027",
+          "date": "2026-11-10T13:00:45",
+          "body": null
+        },
+        {
+          "id": "20972",
+          "title": "ΠΑΡΑΤΑΣΗ ΔΗΛΩΣΕΩΝ ΜΑΘΗΜΑΤΩΝ ΧΕΙΜΕΡΙΝΟΥ ΕΞΑΜΗΝΟΥ 2026-2027",
+          "url": "https://www.uom.gr/20972-paratash-dhloseon-mathhmaton-xeimerinoy-eksamhnoy-2026-2027",
+          "date": "2026-11-09T15:18:54",
+          "body": null
+        },
+        {
+          "id": "20971",
+          "title": "ΠΙΝΑΚΑΣ ΠΡΟΣΩΡΙΝΩΝ ΑΠΟΤΕΛΕΣΜΑΤΩΝ_ΠΡΟΓΡΑΜΜΑ ΔΩΡΕΑΣ Ν. ΠΑΠΠΑ",
+          "url": "https://www.uom.gr/20971-pinakas-prosorinon-apotelesmaton-programma-doreas-n-pappa",
+          "date": "2026-11-09T15:08:29",
+          "body": null
+        },
+        {
+          "id": "20957",
+          "title": "Δελτίο τύπου - MEDSHIFTGREEN",
+          "url": "https://www.uom.gr/20957-deltio-typoy-medshiftgreen",
+          "date": "2026-11-09T09:16:31",
+          "body": null
+        },
+        {
+          "id": "20933",
+          "title": "ΔΗΜΟΣΙΑ ΥΠΟΣΤΗΡΙΞΗ ΔΙΔΑΚΤΟΡΙΚΗΣ ΔΙΑΤΡΙΒΗΣ",
+          "url": "https://www.uom.gr/20933-dhmosia-yposthriksh-didaktorikhs-diatribhs",
+          "date": "2026-11-04T10:35:09",
+          "body": null
+        },
+        {
+          "id": "20925",
+          "title": "Κατατακτήριες εξετάσεις ακαδ.έτους 2026-2027",
+          "url": "https://www.uom.gr/20925-katatakthries-eksetaseis-akad-etoys-2026-2027",
+          "date": "2026-11-03T10:15:45",
+          "body": null
+        }
+      ]
+    },
+    "fin": {
+      "source": "https://www.uom.gr/fin",
+      "posts": [
+        {
+          "id": "21300",
+          "title": "ΠΑΠΥΡΟΙ ΟΡΚΩΜΟΣΙΑΣ 3-6-2026",
+          "url": "https://www.uom.gr/21300-papyroi-orkomosias-3-6-2026",
+          "date": "2026-12-23T10:47:13",
+          "body": {
+            "title": "ΠΑΠΥΡΟΙ ΟΡΚΩΜΟΣΙΑΣ 3-6-2026",
+            "text": [
+              "Σας ενημερώνουμε ότι μπορείτε να παραλάβετε τους παπύρους σας από την Γραμματεία του Τμήματος με την επίδειξη της αστυνομικής σας ταυτότητας. Επίσης μπορείτε να στείλετε εξουσιοδοτημένο άτομο με αστυνομική ταυτότητα ή εταιρεία courier.",
+              "Ώρες λειτουργίας της Γραμματείας 11:30π.μ.-13:00 μ.μ.",
+              "Επίσημες αργίες και Σαββατοκύριακα κλειστά",
+              "(η εξουσιοδότηση μέσω gov.gr).",
+              "Από την γραμματεία"
+            ],
+            "files": [],
+            "links": [
+              {
+                "title": "gov.gr",
+                "url": "http://gov.gr/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "21291",
+          "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος για την υποβολή αιτήσεων υποψηφιότητας Επισκεπτών Καθηγητών για το εαρινό εξάμηνο του ακαδ. έτους 2026-2027 στο Τμήμα Λογιστικής και Χρηματοοικονομικής του Πανεπιστημίου Μακεδονίας, στο πλαίσιο υλοποίησης του έργου «Επισκέπτες Καθηγητές του άρθρου 171 του Ν. 4957/2022».",
+          "url": "https://www.uom.gr/21291-prosklhsh-ekdhloshs-endiaferontos-gia-thn-ypobolh-aithseon-ypopshfiothtas-episkepton-kathhghton-gia-to-earino-eksamhno-toy-akad-etoys-2026-2027-",
+          "date": "2026-12-22T14:22:59",
+          "body": {
+            "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος για την υποβολή αιτήσεων υποψηφιότητας Επισκεπτών Καθηγητών για το εαρινό εξάμηνο του ακαδ. έτους 2026-2027 στο Τμήμα Λογιστικής και Χρηματοοικονομικής του Πανεπιστημίου Μακεδονίας, στο πλαίσιο υλοποίησης του έργου «Επισκέπτες Καθηγητές του άρθρου 171 του Ν. 4957/2022».",
+            "text": [
+              "Δημοσίευση Πρόσκλησης Εκδήλωσης Ενδιαφέροντος για την υποβολή αιτήσεων υποψηφιότητας Επισκεπτών Καθηγητών για το εαρινό εξάμηνο του ακαδ. έτους 2026-2027 στο Τμήμα Λογιστικής και Χρηματοοικονομικής του Πανεπιστημίου Μακεδονίας, στο πλαίσιο υλοποίησης του έργου «Επισκέπτες Καθηγητές του άρθρου 171 του Ν. 4957/2022», που χρηματοδοτείται από ίδιους πόρους.",
+              "https://www.uom.gr/21284-prosklhsh-ekdhloshs-endiaferontos-gia-thn-ypobolh-aithseon-ypopshfiothtas-episkepton-kathhghton-gia-to-earino-eksamhno-toy-akad-etoys-2026-2027-"
+            ],
+            "files": [],
+            "links": [
+              {
+                "title": "https://www.uom.gr/21284-prosklhsh-ekdhloshs-endiaferontos-gia-thn-ypobolh-aithseon-ypopshfiothtas-episkepton-kathhghton-gia-to-earino-eksamhno-toy-akad-etoys-2026-2027-",
+                "url": "https://www.uom.gr/21284-prosklhsh-ekdhloshs-endiaferontos-gia-thn-ypobolh-aithseon-ypopshfiothtas-episkepton-kathhghton-gia-to-earino-eksamhno-toy-akad-etoys-2026-2027-"
+              }
+            ]
+          }
+        },
+        {
+          "id": "21290",
+          "title": "Έγκριση οριστικού πίνακα δικαιούχων φοιτητών/ριών του Τμήματος Λογιστικής και Χρηματοοικονομικής, για τη χορήγηση Υποτροφιών “Νικολάου Παππά” για το έτος 2026",
+          "url": "https://www.uom.gr/21290-egrish-oristikoy-pinaka-dikaioyxon-foithton-rion-toy-tmhmatos-logistikhs-kai-xrhmatooikonomikhs-gia-th-xorhghsh-ypotrofion-nikolaoy-pappa-gia-to",
+          "date": "2026-12-22T14:09:50",
+          "body": null
+        },
+        {
+          "id": "21289",
+          "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος του Τμήματος Λογιστικής και Χρηματοοικονομικής για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496).",
+          "url": "https://www.uom.gr/21289-prosklhsh-ekdhloshs-endiaferontos-toy-tmhmatos-logistikhs-kai-xrhmatooikonomikhs-gia-to-earino-eksamhno-akad-etoys-2026-2027-sto-plaisio-ths-pra",
+          "date": "2026-12-22T14:07:10",
+          "body": null
+        },
+        {
+          "id": "21198",
+          "title": "Εξεταστική περίοδος χειμερινού εξαμήνου 2026-2027: Δευτέρα 18-1-2027 έως Παρασκευή 12-2-2027",
+          "url": "https://www.uom.gr/21198-eksetastikh-periodos-xeimerinoy-eksamhnoy-2026-2027-deytera-18-1-2027-eos-paraskeyh-12-2-2027",
+          "date": "2026-12-07T12:51:50",
+          "body": null
+        },
+        {
+          "id": "21160",
+          "title": "Οδηγίες Ορκωμοσίας Δεκεμβρίου 2026 - Τμήμα Λογιστικής και Χρηματοοικονομικής",
+          "url": "https://www.uom.gr/21160-odhgies-orkomosias-dekembrioy-2026-tmhma-logistikhs-kai-xrhmatooikonomikhs",
+          "date": "2026-12-02T12:32:39",
+          "body": null
+        },
+        {
+          "id": "20999",
+          "title": "Διαπιστωτική πράξη για την ανάδειξη εκπροσώπων των φοιτητών/τριών με τους αναπληρωτές τους, στη Συνέλευση του Τμήματος Λογιστικής και Χρηματοοικονομικής",
+          "url": "https://www.uom.gr/20999-diapistotikh-praksh-gia-thn-anadeiksh-ekprosopon-ton-foithton-trion-me-toys-anaplhrotes-toys-sth-syneleysh-toy-tmhmatos-logistikhs-kai-xrhmatooi",
+          "date": "2026-11-12T14:57:17",
+          "body": null
+        },
+        {
+          "id": "20973",
+          "title": "Ηλεκτρονική υποβολή δικαιολογητικών για εγγραφή Αθλητών/τριών - ακαδ.έτος 2026-2027",
+          "url": "https://www.uom.gr/20973-hlektronikh-ypobolh-dikaiologhtikon-gia-eggrafh-athlhton-trion-akad-etos-2026-2027",
+          "date": "2026-11-09T15:19:24",
+          "body": null
+        },
+        {
+          "id": "20967",
+          "title": "Κατάθεση δικαιολογητικών ορκωμοσίας",
+          "url": "https://www.uom.gr/20967-katathesh-dikaiologhtikon-orkomosias",
+          "date": "2026-11-09T13:04:54",
+          "body": null
+        },
+        {
+          "id": "20963",
+          "title": "Παράταση της αρχικής προθεσμίας περιόδου δηλώσεων για το χειμερινό εξάμηνο ακαδ. έτους 2026-2027",
+          "url": "https://www.uom.gr/20963-paratash-ths-arxikhs-prothesmias-periodoy-dhloseon-gia-to-xeimerino-eksamhno-akad-etoys-2026-2027",
+          "date": "2026-11-09T11:13:06",
+          "body": null
+        }
+      ]
+    },
+    "ies": {
+      "source": "https://www.uom.gr/ies",
+      "posts": [
+        {
+          "id": "21298",
+          "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος του Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496)",
+          "url": "https://www.uom.gr/21298-prosklhsh-ekdhloshs-endiaferontos-toy-tmhmatos-diethnon-kai-eyropaikon-spoydon-gia-to-earino-eksamhno-akad-etoys-2026-2027-sto-plaisio-ths-praks",
+          "date": "2026-12-22T15:51:08",
+          "body": {
+            "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος του Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496)",
+            "text": [
+              "Δημοσίευση Πρόσκλησης Εκδήλωσης Ενδιαφέροντος του Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών για την υποβολή αιτήσεων από νέους Επιστήμονες Κατόχους Διδακτορικού για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496) στο Πρόγραμμα «Ανθρώπινο Δυναμικό και Κοινωνική Συνοχή 2021-2027» (Κωδικός Πρόσκλησης: ΕΚΠ30), που συγχρηματοδοτείται από την Ευρωπαϊκή Ένωση (Ευρωπαϊκό Κοινωνικό Ταμείο (ΕΚΤ) και από Εθνικούς Πόρους, με δικαιούχο τον Ειδικό Λογαριασμό Κονδυλίων Έρευνας του Πανεπιστημίου Μακεδονίας.",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 1: Πολιτικές & Διακυβέρνηση της Ευρωπαϊκής Ένωσης, πατήστε εδώ https://calls.elke.uom.gr/call/20261203-9996b117",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 2: Δίκαιο Ευρωπαϊκής Ένωσης, πατήστε εδώ https://calls.elke.uom.gr/call/20261221-6376b291",
+              "Για την υποβολή αίτησης για το γνωστικό αντικείμενο 3: Διεθνείς Οικονομικές Σχέσεις και Οικονομική Ολοκλήρωση, πατήστε εδώ https://calls.elke.uom.gr/call/20261221-9126b291"
+            ],
+            "files": [],
+            "links": [
+              {
+                "title": "https://calls.elke.uom.gr/call/20261203-9996b117",
+                "url": "https://calls.elke.uom.gr/call/20261203-9996b117"
+              },
+              {
+                "title": "https://calls.elke.uom.gr/call/20261221-6376b291",
+                "url": "https://calls.elke.uom.gr/call/20261221-6376b291"
+              },
+              {
+                "title": "https://calls.elke.uom.gr/call/20261221-9126b291",
+                "url": "https://calls.elke.uom.gr/call/20261221-9126b291"
+              }
+            ]
+          }
+        },
+        {
+          "id": "21262",
+          "title": "ΑΝΑΚΟΙΝΩΣΗ",
+          "url": "https://www.uom.gr/21262-anakoinosh",
+          "date": "2026-12-21T11:49:14",
+          "body": {
+            "title": "ΑΝΑΚΟΙΝΩΣΗ",
+            "text": [
+              "Την Τρίτη 22 Δεκεμβρίου ώρα 10.00 πμ στην αίθουσα συνεδριάσεων του τμήματος ΛΟΓΙΣΤΙΚΗΣ ΚΑΙ ΧΡΗΜΑΤΟΟΙΚΟΝΟΜΙΚΗΣ, αίθουσα 335 στον τρίτο όροφο του Πύργου ΗΘ θα διεξαχθεί δημόσια η εξέταση της διδακτορικής διατριβής της κ. Μαλβίνας Κοντού, υποψήφιας διδάκτορα του Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών, με θέμα:",
+              "«Η ΠΡΟΣΤΑΣΙΑ ΔΕΔΟΜΕΝΩΝ ΨΗΦΙΑΚΗΣ ΑΛΛΗΛΟΥΧΙΑΣ ΤΩΝ ΓΕΝΕΤΙΚΩΝ ΠΟΡΩΝ ΣΤΟ ΕΥΡΩΠΑΪΚΟ ΔΙΚΑΙΟ»",
+              "Η είσοδος είναι ελεύθερη.",
+              "Η επιβλέπουσα",
+              "Δέσποινα Αναγνωστοπούλου",
+              "Καθηγήτρια Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών"
+            ],
+            "files": [],
+            "links": []
+          }
+        },
+        {
+          "id": "21255",
+          "title": "Ολοκλήρωση Workshop με τίτλο «Reinvigorating Realism»",
+          "url": "https://www.uom.gr/21255-oloklhrosh-workshop-me-titlo-reinvigorating-realism",
+          "date": "2026-12-18T13:50:27",
+          "body": null
+        },
+        {
+          "id": "21182",
+          "title": "Στρογγυλή Τράπεζα: «Is Everybody a Realist Now?»",
+          "url": "https://www.uom.gr/21182-stroggylh-trapeza-is-everybody-a-realist-now",
+          "date": "2026-12-04T10:28:22",
+          "body": null
+        },
+        {
+          "id": "21129",
+          "title": "Ημερίδα \"Εκλογές και Κόμματα στην Ελλάδα από το 2019 έως σήμερα: μεταξύ κάλπης, πλατείας και πληκτρολογίου\"",
+          "url": "https://www.uom.gr/21129-hmerida-ekloges-kai-kommata-sthn-ellada-apo-to-2019-eos-shmera-metaksy-kalphs-plateias-kai-plhktrologioy",
+          "date": "2026-11-30T09:38:37",
+          "body": null
+        },
+        {
+          "id": "21002",
+          "title": "Workshop με τίτλο «Reinvigorating Realism»",
+          "url": "https://www.uom.gr/21002-workshop-me-titlo-reinvigorating-realism",
+          "date": "2026-11-12T19:31:04",
+          "body": null
+        },
+        {
+          "id": "20997",
+          "title": "Διαπιστωτική Πράξη εκλογής εκπροσώπων των φοιτητών στη Συνέλευση του Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών της Σχολής Κοινωνικών, Ανθρωπιστικών Επιστημών και Τεχνών του Πανεπιστημίου Μακεδονίας",
+          "url": "https://www.uom.gr/20997-diapistotikh-praksh-ekloghs-ekprosopon-ton-foithton-sth-syneleysh-toy-tmhmatos-diethnon-kai-eyropaikon-spoydon-ths-sxolhs-koinonikon-anthropisti",
+          "date": "2026-11-12T12:38:54",
+          "body": null
+        },
+        {
+          "id": "20985",
+          "title": "Επίτιμος Διδάκτορας του Πανεπιστημίου Μακεδονίας αναγορεύτηκε ο Πρόεδρος της Κυπριακής Δημοκρατίας Νίκος Χριστοδουλίδης",
+          "url": "https://www.uom.gr/20985-epitimos-didaktoras-toy-panepisthmioy-makedonias-anagoreythke-o-proedros-ths-kypriakhs-dhmokratias-nikos-xristodoylidhs",
+          "date": "2026-11-11T10:53:14",
+          "body": null
+        },
+        {
+          "id": "20962",
+          "title": "Ορισμός Διαχειριστή Εκλογικής Διαδικασίας για την ανάδειξη των εκπροσώπων των φοιτητών/ -τριών στη Συνέλευση του Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών της Σχολής Κοινωνικών, Ανθρωπιστικών Επιστημών και Τεχνών του Πανεπιστημίου Μακεδονίας με θητεία από 1-1-2027 έως 31-12-2027",
+          "url": "https://www.uom.gr/20962-orismos-diaxeiristh-eklogikhs-diadikasias-gia-thn-anadeiksh-ton-ekprosopon-ton-foithton-trion-sth-syneleysh-toy-tmhmatos-diethnon-kai-eyropaikon",
+          "date": "2026-11-09T10:59:16",
+          "body": null
+        },
+        {
+          "id": "20961",
+          "title": "ΑΝΑΚΗΡΥΞΗ ΥΠΟΨΗΦΙΩΝ για την ανάδειξη εκπροσώπων των φοιτητών/τριών του Τμήματος Διεθνών και Ευρωπαϊκών Σπουδών της Σχολής Κοινωνικών, Ανθρωπιστικών Επιστημών και Τεχνών του Πανεπιστημίου Μακεδονίας μετά των αναπληρωτών/τριών τους από το σύνολο των φοιτητών/τριών των Προγραμμάτων Σπουδών πρώτου, δευτέρου και τρίτου κύκλου της ακαδημαϊκής μονάδας για την κατά νόμο συμμετοχή τους στη Συνέλευση του Τμήματος με ετήσια θητεία από 1.1.2027 έως 31.12.2027",
+          "url": "https://www.uom.gr/20961-anakhryksh-ypopshfion-gia-thn-anadeiksh-ekprosopon-ton-foithton-trion-toy-tmhmatos-diethnon-kai-eyropaikon-spoydon-ths-sxolhs-koinonikon-anthrop",
+          "date": "2026-11-09T10:58:09",
+          "body": null
+        }
+      ]
+    },
+    "bso": {
+      "source": "https://www.uom.gr/bso",
+      "posts": [
+        {
+          "id": "21293",
+          "title": "Πρόσκληση Εκδήλωσης Ενδιαφέροντος του Τμήματος Βαλκανικών, Σλαβικών και Ανατολικών Σπουδών για το εαρινό εξάμηνο ακαδ. έτους 2026-2027 στο πλαίσιο της Πράξης με τίτλο «Απόκτηση Ακαδημαϊκής Διδακτικής Εμπειρίας στο Πανεπιστήμιο Μακεδονίας για το ακ. έτος 2026-2027» (κωδικός MIS: 6057496).",
+          "url": "https://www.uom.gr/21293-prosklhsh-ekdhloshs-endiaferontos-toy-tmhmatos-balkanikon-slabikon-kai-anatolikon-spoydon-gia-to-earino-eksamhno-akad-etoys-2026-2027-sto-plaisi",
+          "date": "2026-12-22T14:37:50",
+          "body": null
+        },
+        {
+          "id": "21282",
+          "title": "«Αξίζεις μια ζωή χωρίς φόβο»: Μια φοιτητική πρωτοβουλία του ΒΣΑΣ και του ELAB κατά της έμφυλης βίας",
+          "url": "https://www.uom.gr/21282-aksizeis-mia-zoh-xoris-fobo-mia-foithtikh-protoboylia-toy-bsas-kai-toy-elab-kata-ths-emfylhs-bias",
+          "date": "2026-12-22T11:25:50",
+          "body": null
+        },
+        {
+          "id": "21265",
+          "title": "Προκήρυξη εισαγωγής μεταπτυχιακών φοιτητών στο M.Sc. in Humanitarian Logistics and Crisis Management για το ακαδημαϊκό έτος 2026-2027 - Παράταση έως 16 Ιανουαρίου 2027",
+          "url": "https://www.uom.gr/21265-prokhryksh-eisagoghs-metaptyxiakon-foithton-sto-m-sc-in-humanitarian-logistics-and-crisis-management-gia-to-akadhmaiko-etos-2026-2027-paratash-e",
+          "date": "2026-12-21T12:06:01",
+          "body": null
+        },
+        {
+          "id": "21258",
+          "title": "ΠΡΟΣΚΛΗΣΗ ΕΚΔΗΛΩΣΗΣ ΕΝΔΙΑΦΕΡΟΝΤΟΣ ΓΙΑ ΤΗΝ ΠΡΟΣΛΗΨΗ ΕΝΤΕΤΑΛΜΕΝΩΝ ΔΙΔΑΣΚΟΝΤΩΝ ΒΑΣΕΙ ΤΟΥ ν. 4957/2022 (άρθρο 173) ΣΤΟ ΤΜΗΜΑ ΒΑΛΚΑΝΙΚΩΝ, ΣΛΑΒΙΚΩΝ ΚΑΙ ΑΝΑΤΟΛΙΚΩΝ ΣΠΟΥΔΩΝ ΤΗΣ ΣΧΟΛΗΣ ΟΙΚΟΝΟΜΙΚΩΝ ΚΑΙ ΠΕΡΙΦΕΡΕΙΑΚΩΝ ΣΠΟΥΔΩΝ ΤΟΥ ΠΑΝΕΠΙΣΤΗΜΙΟΥ ΜΑΚΕΔΟΝΙΑΣ",
+          "url": "https://www.uom.gr/21258-prosklhsh-ekdhloshs-endiaferontos-gia-thn-proslhpsh-entetalmenon-didaskonton-basei-toy-n-4957-2022-arthro-173-sto-tmhma-balkanikon-slabikon-kai-",
+          "date": "2026-12-19T19:44:06",
+          "body": null
+        },
+        {
+          "id": "21250",
+          "title": "ΕΝΗΜΕΡΩΣΗ ΕΝΔΙΑΦΕΡΟΜΕΝΩΝ ΓΙΑ ΤΗ ΧΟΡΗΓΗΣΗ, ΚΑΤΑ ΤΑ ΑΚΑΔΗΜΑΪΚΑ ΕΤΗ 2017-18,2018-19, 2019-20, 2020-21, 2021-22, 2022-23, 2023-24, 2024-25 ΚΑΙ 2025-26 ΠΡΟΠΤΥΧΙΑΚΩΝ ΥΠΟΤΡΟΦΙΩΝ ΑΠΟ ΤΑ ΕΣΟΔΑ ΤΗΣ ΚΛΗΡΟΝΟΜΙΑΣ ΘΕΟΔΩΡΟΥ ΜΑΝΟΥΣΗ",
+          "url": "https://www.uom.gr/21250-enhmerosh-endiaferomenon-gia-th-xorhghsh-kata-ta-akadhmaika-eth-2017-18-2018-19-2019-20-2020-21-2021-22-2022-23-2023-24-2024-25-kai-2025-26-prop",
+          "date": "2026-12-17T15:15:59",
+          "body": null
+        },
+        {
+          "id": "21219",
+          "title": "Δημόσια υποστήριξη διδακτορικής διατριβής: «Στρατιωτική Αρχαιολογία: Μακεδονία και Α' Παγκόσμιος Πόλεμος» (18/12/2026)",
+          "url": "https://www.uom.gr/21219-dhmosia-yposthriksh-didaktorikhs-diatribhs-stratiotikh-arxaiologia-makedonia-kai-a-pagosmios-polemos-18-12-2026",
+          "date": "2026-12-10T12:35:21",
+          "body": null
+        },
+        {
+          "id": "21186",
+          "title": "Πρόσκληση συμμετοχής στο Πρόγραμμα της Πρεσβείας των Η.Π.Α. στην Αθήνα με τίτλο «AMBASSADORS FUND FOR SUMMER WORK TRAVEL (SWT) SCHOLARSHIP» για το καλοκαίρι του 2027",
+          "url": "https://www.uom.gr/21186-prosklhsh-symmetoxhs-sto-programma-ths-presbeias-ton-h-p-a-sthn-athhna-me-titlo-ambassadors-fund-for-summer-work-travel-swt-scholarship-gia-to-k",
+          "date": "2026-12-04T11:33:43",
+          "body": null
+        },
+        {
+          "id": "21163",
+          "title": "1o Φοιτητικό Διεπιστημονικό Συνέδριο με τίτλο «Ανισότητα: Οικονομικοί δείκτες και κοινωνικές πραγματικότητες»",
+          "url": "https://www.uom.gr/21163-1o-foithtiko-diepisthmoniko-synedrio-me-titlo-anisothta-oikonomikoi-deiktes-kai-koinonikes-pragmatikothtes",
+          "date": "2026-12-02T19:32:58",
+          "body": null
+        },
+        {
+          "id": "21137",
+          "title": "ΔΙΑΠΙΣΤΩΤΙΚΗ ΠΡΑΞΗ ΠΡΟΕΔΡΟΥ ΤΜΗΜΑΤΟΣ ΒΑΛΚΑΝΙΚΩΝ, ΣΛΑΒΙΚΩΝ ΚΑΙ ΑΝΑΤΟΛΙΚΩΝ ΣΠΟΥΔΩΝ ΓΙΑ ΑΠΟΧΩΡΗΣΗ ΤΟΥ ΚΑΘΗΓΗΤΗ Ι. ΜΑΝΟΥ ΑΠΟ ΜΕΛΟΣ ΤΟΥ ΕΡΓΑΣΤΗΡΙΟΥ/ΠΟΛΙΤΙΣΜΟΣ-ΣΥΝΟΡΑ-ΦΥΛΟ",
+          "url": "https://www.uom.gr/21137-diapistotikh-praksh-proedroy-tmhmatos-balkanikon-slabikon-kai-anatolikon-spoydon-gia-apoxorhsh-toy-kathhghth-i-manoy-apo-melos-toy-ergasthrioy-p",
+          "date": "2026-11-30T15:40:04",
+          "body": null
+        },
+        {
+          "id": "21135",
+          "title": "ΠΡΟΣΚΛΗΣΗ ΥΠΟΒΟΛΗΣ ΑΙΤΗΣΗΣ ΓΙΑ ΣΥΜΜΕΤΟΧΗ ΣΤΟ ΠΡΟΓΡΑΜΜΑ ERASMUS+ BIP «ΔΙΑΓΛΩΣΣΙΚΗ ΑΛΛΗΛΟΚΑΤΑΝΟΗΣΗ: ΣΛΑΒΙΚΕΣ ΓΛΩΣΣΕΣ»",
+          "url": "https://www.uom.gr/21135-prosklhsh-ypobolhs-aithshs-gia-symmetoxh-sto-programma-erasmus-bip-diaglossikh-allhlokatanohsh-slabikes-glosses",
+          "date": "2026-11-30T13:34:30",
           "body": null
         }
       ]
